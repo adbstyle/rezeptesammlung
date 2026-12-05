@@ -87,7 +87,7 @@ category: Hauptgericht
 cuisine: Indien
 diet: [vegan, gluten_free]
 difficulty: einfach
-times: { prep: 15, cook: 30 }   # Minuten; optional rest
+times: { prep: 15, cook: 30 }   # Minuten; optional rest und lead (Vorlaufzeit)
 yield: { servings: 4 }
 images: [images/goldenes-dal.jpg]
 

@@ -14,7 +14,7 @@ season: [sommer]
 occasions: [familie]
 keywords: [pastetli, blätterteig, brätkügeli, kohlrabi, erbsen, klassiker]
 difficulty: einfach
-times: { prep: 10, cook: 15 }   # Original: Zubereitung ca. 25 Minuten
+times: { prep: 10, cook: 15, lead: 25 }   # Original: Zubereitung ca. 25 Minuten
 yield:
   servings: 4
   description: Für 4 Personen

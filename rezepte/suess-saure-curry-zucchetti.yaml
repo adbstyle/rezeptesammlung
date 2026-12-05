@@ -19,7 +19,7 @@ keywords: [einmachen, eingemachtes, zucchetti, curry, süss-sauer, vorrat, reste
 season: [sommer, herbst]
 diet: [vegan, vegetarian, gluten_free, lactose_free]
 difficulty: einfach
-times: { prep: 50, cook: 15, rest: 4320 }   # rest = 3 Nächte zwischen Tag 1 und Tag 4
+times: { prep: 50, cook: 15, rest: 4320, lead: 4385 }   # rest = 3 Nächte zwischen Tag 1 und Tag 4
 yield:
   servings: 6
   description: 6 Einmachgläser à 400 ml

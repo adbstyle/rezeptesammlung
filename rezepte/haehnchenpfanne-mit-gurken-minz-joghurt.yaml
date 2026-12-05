@@ -14,7 +14,7 @@ category: Hauptgericht
 cuisine: orientalisch
 keywords: [hähnchen, ras el-hanout, gurke, minze, joghurt, feta, meze]
 difficulty: einfach
-times: { prep: 25, cook: 10, rest: 15 }   # Quelle: 50 Min. gesamt; Aufteilung geschätzt
+times: { prep: 25, cook: 10, rest: 15, lead: 50 }   # Quelle: 50 Min. gesamt; Aufteilung geschätzt
 yield:
   servings: 4
 

@@ -15,7 +15,7 @@ cuisine: orientalisch
 keywords: [spinat, mangold, filoteig, börek, joghurt, minze, sumach, meze]
 diet: [vegetarian]
 difficulty: einfach
-times: { prep: 30, cook: 30 }   # Zeiten geschätzt, im Buch nicht angegeben
+times: { prep: 30, cook: 30, lead: 60 }   # Zeiten geschätzt, im Buch nicht angegeben
 yield:
   servings: 4   # im Buch nicht angegeben — geschätzt
 

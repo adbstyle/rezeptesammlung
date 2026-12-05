@@ -15,7 +15,7 @@ occasions: [gaeste]
 keywords: [rosenkohl, feta, mezze]
 diet: [vegetarian]
 difficulty: einfach
-times: { prep: 15, cook: 15 }   # Original ohne Zeitangaben — geschätzt
+times: { prep: 15, cook: 15, lead: 30 }   # Original ohne Zeitangaben — geschätzt
 yield:
   servings: 4                   # Original ohne Portionenangabe — geschätzt (1 kg Rosenkohl als Hauptgericht)
   description: Für 4 Personen

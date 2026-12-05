@@ -15,7 +15,7 @@ category: Hauptgericht
 cuisine: peruanisch
 keywords: [lomo saltado, rind, wok, peru, pfannengericht]
 difficulty: mittel
-times: { prep: 20, cook: 10, rest: 240 }   # rest = 4 h marinieren
+times: { prep: 20, cook: 10, rest: 240, lead: 270 }   # rest = 4 h marinieren
 yield:
   servings: 4
   description: Für 4 Personen

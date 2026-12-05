@@ -17,7 +17,7 @@ season: [fruehling]
 keywords: [rhabarber, tiramisu, mascarpone, quark, löffelbiscuits]
 diet: [vegetarian]
 difficulty: einfach
-times: { prep: 30, cook: 10, rest: 180 }   # Kühlzeit geschätzt
+times: { prep: 30, cook: 10, rest: 180, lead: 220 }   # Kühlzeit geschätzt
 yield:
   servings: 6
   description: Für 6 Personen

@@ -190,13 +190,12 @@
     return parts.join(" · ");
   }
 
-  // Gesamtzeit = Vorbereiten + Kochen + Ruhen, also so früh vor dem Essen starten.
-  // Nur sinnvoll, wenn mehr als eine Zeit angegeben ist.
-  function totalLabel(recipe) {
-    const t = recipe.times || {};
-    const given = [t.prep, t.cook, t.rest].filter(Boolean).length;
-    if (given < 2) return "";
-    return `Gesamt ${formatDuration(totalTime(recipe))} – so früh vor dem Essen starten`;
+  // Vorlaufzeit (times.lead): so früh vor dem Essen muss man beginnen. Wird je
+  // Rezept erfasst und nicht aus prep/cook/rest addiert, weil sich Schritte
+  // überlappen (Tomaten vorbereiten, während der Teig geht).
+  function leadLabel(recipe) {
+    const lead = (recipe.times || {}).lead;
+    return lead ? `Vorlaufzeit ${formatDuration(lead)} – so früh vor dem Essen beginnen` : "";
   }
 
   function totalTime(recipe) {
@@ -234,7 +233,7 @@
   function cardTemplate(recipe) {
     const img = imageUrl(recipe);
     const diet = (recipe.diet || []).map(dietLabel);
-    const tt = totalTime(recipe);
+    const tt = (recipe.times || {}).lead || totalTime(recipe);
     return `
       <article class="rcard" data-id="${esc(recipe.id)}" tabindex="0">
         <div class="rcard__media" ${img ? "" : 'data-empty="1"'}>
@@ -265,7 +264,7 @@
         ${recipe.description ? `<p class="detail__desc">${esc(recipe.description)}</p>` : ""}
         <div class="detail__meta">
           ${timeLabel(recipe) ? `<span>${esc(timeLabel(recipe))}</span>` : ""}
-          ${totalLabel(recipe) ? `<span class="detail__total">${esc(totalLabel(recipe))}</span>` : ""}
+          ${leadLabel(recipe) ? `<span class="detail__lead">${esc(leadLabel(recipe))}</span>` : ""}
           ${recipe.difficulty ? `<span>Schwierigkeit: ${esc(recipe.difficulty)}</span>` : ""}
           ${recipe.yield && recipe.yield.servings ? `<span>${esc(recipe.yield.servings)} Portionen</span>` : ""}
         </div>

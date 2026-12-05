@@ -15,7 +15,7 @@ cuisine: indisch
 keywords: [dal, linsen, kurkuma, pickles, fermentiert]
 diet: [vegetarian, gluten_free]
 difficulty: einfach
-times: { prep: 20, cook: 25, rest: 600 }   # rest: eingelegtes Gemüse zieht über Nacht
+times: { prep: 20, cook: 25, rest: 600, lead: 645 }   # rest: eingelegtes Gemüse zieht über Nacht
 yield:
   servings: 4
   description: Für 4 Personen

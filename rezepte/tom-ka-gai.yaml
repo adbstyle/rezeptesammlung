@@ -13,7 +13,7 @@ dish_type: Suppe
 cuisine: thailändisch
 keywords: [tom ka gai, kokos, poulet, thailand, galangal]
 difficulty: einfach
-times: { prep: 30, cook: 10 }
+times: { prep: 30, cook: 10, lead: 40 }
 yield:
   servings: 4
   description: Für 4 Personen

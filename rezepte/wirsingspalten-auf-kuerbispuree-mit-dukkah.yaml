@@ -16,7 +16,7 @@ cuisine: orientalisch
 keywords: [wirsing, kürbis, hokkaido, dukkah, kräuter, meze]
 diet: [vegetarian, gluten_free]
 difficulty: einfach
-times: { prep: 15, cook: 75 }   # Zeiten geschätzt, im Buch nur Backzeiten genannt
+times: { prep: 15, cook: 75, lead: 80 }   # Zeiten geschätzt, im Buch nur Backzeiten genannt
 yield:
   servings: 4   # im Buch nicht angegeben — geschätzt
 

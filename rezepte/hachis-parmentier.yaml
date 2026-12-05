@@ -13,7 +13,7 @@ cuisine: Frankreich
 keywords: [hackfleisch, kartoffeln, auflauf, gratin, familie]
 occasions: [familie]
 difficulty: einfach
-times: { prep: 50, cook: 30 }
+times: { prep: 50, cook: 30, lead: 80 }
 yield:
   servings: 4
   description: Für 4 Personen

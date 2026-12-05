@@ -13,7 +13,7 @@ cuisine: orientalisch
 keywords: [kartoffeln, mezze, harissa, radicchio, pinienkerne]
 diet: [vegan, vegetarian, gluten_free, lactose_free]
 difficulty: einfach
-times: { prep: 25, cook: 20 }   # Original nennt nur Zubereitungszeit 45 Min. gesamt
+times: { prep: 25, cook: 20, lead: 45 }   # Original nennt nur Zubereitungszeit 45 Min. gesamt
 yield:
   servings: 4
   description: Für 4 Personen

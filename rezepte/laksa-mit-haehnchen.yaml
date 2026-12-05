@@ -13,7 +13,7 @@ cuisine: asiatisch
 season: [herbst, winter]
 keywords: [nudeln, curry, laksa, malaysia]
 difficulty: mittel
-times: { prep: 40 }
+times: { prep: 40, lead: 40 }
 yield:
   servings: 2
   description: Für 2 Personen

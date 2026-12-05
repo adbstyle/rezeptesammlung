@@ -15,7 +15,7 @@ cuisine: israelisch
 keywords: [falafel, kichererbsen, koriander, petersilie, meze]
 diet: [vegan, vegetarian, gluten_free, lactose_free]
 difficulty: einfach
-times: { prep: 25, cook: 15, rest: 1500 }   # Quelle: 25 Min. aktiv; rest = über Nacht einweichen + 1 Std. kühlen; Frittierzeit geschätzt
+times: { prep: 25, cook: 15, rest: 780, lead: 820 }   # Quelle: 25 Min. aktiv; rest = ca. 12 Std. über Nacht einweichen + 1 Std. kühlen; Frittierzeit geschätzt
 yield:
   servings: 6
 

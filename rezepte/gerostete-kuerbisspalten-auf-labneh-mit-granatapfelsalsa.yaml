@@ -15,7 +15,7 @@ cuisine: orientalisch
 keywords: [kürbis, hokkaido, labneh, granatapfel, kräuter, meze]
 diet: [vegetarian, gluten_free]
 difficulty: einfach
-times: { prep: 25, cook: 20 }   # Zeiten geschätzt, im Buch nur «15–20 Min. backen»
+times: { prep: 25, cook: 20, lead: 40 }   # Zeiten geschätzt, im Buch nur «15–20 Min. backen»
 yield:
   servings: 4   # im Buch nicht angegeben — geschätzt
 

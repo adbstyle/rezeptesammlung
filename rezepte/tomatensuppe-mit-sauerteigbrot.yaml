@@ -18,7 +18,7 @@ cuisine: israelisch
 keywords: [tomaten, suppe, sauerteigbrot, kreuzkümmel, koriander, jerusalem]
 diet: [vegan, vegetarian, lactose_free]
 difficulty: einfach
-times: { prep: 15, cook: 30 }
+times: { prep: 15, cook: 30, lead: 45 }
 yield:
   servings: 4
   description: Für 4 Personen

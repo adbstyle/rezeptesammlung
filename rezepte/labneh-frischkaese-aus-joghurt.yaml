@@ -15,7 +15,7 @@ cuisine: orientalisch
 keywords: [labneh, joghurt, frischkäse, dip, meze]
 diet: [vegetarian, gluten_free]
 difficulty: einfach
-times: { prep: 10, rest: 720 }   # 12 Stunden abtropfen im Kühlschrank
+times: { prep: 10, rest: 720, lead: 730 }   # 12 Stunden abtropfen im Kühlschrank
 yield:
   servings: 4   # Quelle: «1 Portion» — als Dip für ca. 4 geschätzt
 

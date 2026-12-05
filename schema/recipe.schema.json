@@ -55,7 +55,8 @@
       "properties": {
         "prep": { "type": "integer", "minimum": 0 },
         "cook": { "type": "integer", "minimum": 0 },
-        "rest": { "type": "integer", "minimum": 0 }
+        "rest": { "type": "integer", "minimum": 0 },
+        "lead": { "type": "integer", "minimum": 0 }
       }
     },
     "yield": {

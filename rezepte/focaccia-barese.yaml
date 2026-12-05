@@ -17,7 +17,7 @@ cuisine: Italien
 keywords: [focaccia, bari, apulien, tomaten, oliven, oregano, hefeteig]
 diet: [vegan, vegetarian, lactose_free]
 difficulty: mittel
-times: { prep: 30, cook: 20, rest: 150 }   # aus dem Video: 1,5 Std. + 30–45 Min. + 30 Min. Ruhe; Knet- und Vorbereitungszeit geschätzt
+times: { prep: 30, cook: 20, rest: 150, lead: 200 }   # aus dem Video: 1,5 Std. + 30–45 Min. + 30 Min. Ruhe; Knet- und Vorbereitungszeit geschätzt
 yield:
   servings: 4   # 1 Blech à 45 cm; Originalrezept im Video: 2 kg Mehl für 3 Bleche, hier auf ein Drittel umgerechnet
 

@@ -100,10 +100,14 @@ times:
   prep: 20        # → PT20M beim JSON-LD-export
   cook: 35
   rest: 90        # eigenes feld; schema.org kennt kein rest
+  lead: 150       # optional: Vorlaufzeit, so früh vor dem Essen beginnen
 ```
 
-`total` wird **berechnet** (`prep + cook + rest`), nie erfasst. Export:
-`totalTime = PT145M`. ISO-8601-Dauern (`PT20M`) sind reines Exportformat.
+`lead` (Vorlaufzeit) wird **pro Rezept erfasst**, nicht berechnet: Schritte
+überlappen sich (Tomaten vorbereiten, während der Teig geht), eine Summe
+wäre falsch. Die Website zeigt sie als «Vorlaufzeit … – so früh vor dem
+Essen beginnen». `total` für den Export wird weiterhin **berechnet**
+(`prep + cook + rest`), nie erfasst. Export: `totalTime = PT145M`. ISO-8601-Dauern (`PT20M`) sind reines Exportformat.
 
 ### 4.3 `yield`
 

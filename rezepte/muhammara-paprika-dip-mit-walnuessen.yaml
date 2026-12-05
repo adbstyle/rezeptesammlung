@@ -15,7 +15,7 @@ cuisine: orientalisch
 keywords: [muhammara, paprika, walnüsse, granatapfel, dip, meze]
 diet: [vegan, vegetarian, gluten_free, lactose_free]
 difficulty: einfach
-times: { prep: 5, cook: 45 }   # Quelle: 50 Min. gesamt, 5 Min. aktiv
+times: { prep: 5, cook: 45, lead: 50 }   # Quelle: 50 Min. gesamt, 5 Min. aktiv
 yield:
   servings: 4   # in der Quelle nicht angegeben — geschätzt
 

@@ -16,7 +16,7 @@ cuisine: libanesisch
 keywords: [batata harra, kartoffeln, scharf, koriander, meze]
 diet: [vegan, vegetarian, gluten_free, lactose_free]
 difficulty: einfach
-times: { prep: 20, cook: 35 }   # Quelle: 55 Min. gesamt
+times: { prep: 20, cook: 35, lead: 55 }   # Quelle: 55 Min. gesamt
 yield:
   servings: 4
 

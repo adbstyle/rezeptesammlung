@@ -17,7 +17,7 @@ season: [winter]
 occasions: [gaeste]
 keywords: [pho, rind, vietnam, reisnudeln]
 difficulty: anspruchsvoll
-times: { prep: 30, cook: 300 }   # prep geschätzt — Original nennt nur die Kochzeit (5 h)
+times: { prep: 30, cook: 300, lead: 330 }   # prep geschätzt — Original nennt nur die Kochzeit (5 h)
 yield:
   servings: 4
   description: Für 4 Personen

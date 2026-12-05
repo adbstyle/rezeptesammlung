@@ -359,7 +359,7 @@ main {
   margin-top: 0.5rem;
 }
 
-.detail__total {
+.detail__lead {
   flex-basis: 100%;
   font-weight: 500;
   color: var(--ink);

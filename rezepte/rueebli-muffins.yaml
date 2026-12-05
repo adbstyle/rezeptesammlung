@@ -15,7 +15,7 @@ occasions: [ostern, familie]
 keywords: [rüebli, muffins, mandeln, marzipan, zitrone]
 diet: [vegetarian]
 difficulty: einfach
-times: { prep: 20, cook: 25 }
+times: { prep: 20, cook: 25, lead: 45 }
 yield:
   servings: 6
   description: 6 Stück

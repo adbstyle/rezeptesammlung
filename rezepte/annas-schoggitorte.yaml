@@ -16,7 +16,7 @@ cuisine: Schweiz
 keywords: [schoggitorte, schokolade, kuchen, familienrezept]
 diet: [vegetarian]
 difficulty: einfach
-times: { prep: 20, cook: 30 }   # prep geschätzt; Original nennt nur die Backzeit
+times: { prep: 20, cook: 30, lead: 50 }   # prep geschätzt; Original nennt nur die Backzeit
 yield:
   servings: 8
   description: 1 Torte (ca. 8 Stücke)

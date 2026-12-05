@@ -16,7 +16,7 @@ cuisine: orientalisch
 keywords: [datteln, ziegenkäse, pizzateig, fladen, thymian, vegi]
 diet: [vegetarian]
 difficulty: einfach
-times: { prep: 20, cook: 20 }
+times: { prep: 20, cook: 20, lead: 40 }
 yield:
   servings: 4
   description: 1 Blech (ca. 25 × 38 cm)

@@ -17,7 +17,7 @@ cuisine: Italien
 keywords: [caponata, auberginen, sizilien, antipasto, süss-sauer]
 diet: [vegan, vegetarian, gluten_free, lactose_free]
 difficulty: mittel
-times: { prep: 20, cook: 40, rest: 60 }   # geschätzt; rest = 1 h Auberginen wässern
+times: { prep: 20, cook: 40, rest: 60, lead: 120 }   # geschätzt; rest = 1 h Auberginen wässern
 yield:
   servings: 4
   description: Für 4–6 Personen

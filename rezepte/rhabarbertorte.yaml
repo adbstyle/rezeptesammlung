@@ -17,7 +17,7 @@ season: [fruehling]
 keywords: [rhabarber, kuchen, rührteig, frühling]
 diet: [vegetarian]
 difficulty: einfach
-times: { prep: 20, cook: 40 }
+times: { prep: 20, cook: 40, lead: 60 }
 yield:
   servings: 12
   description: 1 Torte (Springform ca. 26 cm)

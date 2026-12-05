@@ -17,7 +17,7 @@ cuisine: Italien
 keywords: [focaccia, hefeteig, gemüse, blech, tibits]
 diet: [vegan, vegetarian, lactose_free]
 difficulty: mittel
-times: { prep: 20, cook: 25, rest: 50 }   # rest = 15 + 35 Min. Gehzeit; Backzeit 20–25 Min.
+times: { prep: 20, cook: 25, rest: 50, lead: 95 }   # rest = 15 + 35 Min. Gehzeit; Backzeit 20–25 Min.
 yield:
   servings: 4
   description: 1 Blech à 28 cm (ca. 4 Personen)

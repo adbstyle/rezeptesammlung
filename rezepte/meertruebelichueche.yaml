@@ -17,7 +17,7 @@ cuisine: Schweiz
 keywords: [meertrübeli, johannisbeeren, ribisel, baiser, familienrezept]
 diet: [vegetarian]
 difficulty: mittel
-times: { prep: 30, cook: 40, rest: 60 }   # rest = 1 Std. Teig ruhen; cook = 10 Min. Boden + 30 Min. gefüllt
+times: { prep: 30, cook: 40, rest: 60, lead: 130 }   # rest = 1 Std. Teig ruhen; cook = 10 Min. Boden + 30 Min. gefüllt
 yield:
   servings: 12
   description: 1 Torte (ca. 12 Stücke)

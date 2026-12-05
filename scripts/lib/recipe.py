@@ -207,7 +207,10 @@ def render_markdown(recipe: dict, factor: float, units: dict[str, str],
         meta.append(f"Kochen: {format_minutes(times['cook'])}")
     if times.get("rest"):
         meta.append(f"Ruhen: {format_minutes(times['rest'])}")
-    meta.append(f"Total: {format_minutes(total)}")
+    if times.get("lead"):
+        meta.append(f"Vorlaufzeit: {format_minutes(times['lead'])}")
+    else:
+        meta.append(f"Total: {format_minutes(total)}")
     if recipe.get("difficulty"):
         meta.append(f"Schwierigkeit: {recipe['difficulty']}")
     servings = recipe["yield"]["servings"]

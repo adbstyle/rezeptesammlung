@@ -17,7 +17,7 @@ dish_type: Kuchen & Torten
 keywords: [cheesecake, frischkäse, quark, heidelbeeren, himbeeren, butterkekse]
 diet: [vegetarian]
 difficulty: einfach
-times: { prep: 25, cook: 60, rest: 120 }   # rest = Auskühlen im Ofen
+times: { prep: 25, cook: 60, rest: 120, lead: 205 }   # rest = Auskühlen im Ofen
 yield:
   servings: 12
   description: 1 Kuchen (Springform ca. 24 cm)

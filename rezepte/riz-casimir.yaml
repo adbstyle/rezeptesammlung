@@ -12,7 +12,7 @@ cuisine: Schweiz
 occasions: [familie]
 keywords: [curry, poulet, banane, fruchtcocktail, klassiker, reis]
 difficulty: einfach
-times: { prep: 15, cook: 15 }   # Original: Zubereitung ca. 30 Minuten
+times: { prep: 15, cook: 15, lead: 30 }   # Original: Zubereitung ca. 30 Minuten
 yield:
   servings: 4
   description: Für 4 Personen

@@ -64,6 +64,13 @@ Rezept, das es nicht (mehr) gibt, erscheint ein Hinweis über der normalen
 und lässt den Link gültig. Umbenennen einer `id` bricht alte Links, es gibt
 keine Weiterleitung.
 
+Auch die Filter stehen in der Adresse und lassen sich teilen:
+`…/?gang=Vorspeise&ernaehrung=vegetarian&tag=meze&suche=joghurt`. Alle
+Parameter sind optional und kombinierbar, ein Rezept-Link darf sie
+mitführen (`…/?tag=meze#/focaccia-barese`). Ein Filter-Wechsel ersetzt nur
+den aktuellen History-Eintrag, der Zurück-Button bleibt dem Rezept
+vorbehalten.
+
 Läuft die Seite nicht auf Pages (z. B. lokal geöffnet), fällt sie auf
 raw.githubusercontent zurück. Quell-Repo und Branch sind in
 [config.js](config.js) konfiguriert. GitHub Pages ist auf «Deploy from a

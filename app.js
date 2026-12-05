@@ -88,6 +88,46 @@
 
   const basePath = () => location.pathname + location.search;
 
+  // Filter in der Query: ?gang=Vorspeise&ernaehrung=vegetarian&tag=meze&suche=…
+  // Der Hash bleibt allein dem offenen Rezept vorbehalten (#/<id>), beides
+  // lässt sich kombinieren: …/?tag=meze#/focaccia-barese. Ein Filter-Wechsel
+  // ersetzt nur den aktuellen History-Eintrag, damit «Zurück» nicht durch
+  // jeden Chip-Klick wandern muss.
+  function readFiltersFromUrl() {
+    const p = new URLSearchParams(location.search);
+    activeCategory = p.get("gang") || null;
+    activeDiet = p.get("ernaehrung") || null;
+    activeTag = p.get("tag") || null;
+    els.search.value = p.get("suche") || "";
+  }
+
+  function writeFiltersToUrl() {
+    const p = new URLSearchParams();
+    if (activeCategory) p.set("gang", activeCategory);
+    if (activeDiet) p.set("ernaehrung", activeDiet);
+    if (activeTag) p.set("tag", activeTag);
+    const q = els.search.value.trim();
+    if (q) p.set("suche", q);
+    const qs = p.toString();
+    rewriteHistory("replaceState", location.pathname + (qs ? `?${qs}` : "") + location.hash);
+  }
+
+  let searchUrlTimer = null;
+  function scheduleSearchUrlWrite() {
+    clearTimeout(searchUrlTimer);
+    searchUrlTimer = setTimeout(writeFiltersToUrl, 300);
+  }
+
+  function syncChips() {
+    els.chips.querySelectorAll(".chip").forEach((c) => {
+      const active =
+        (c.dataset.type === "category" && c.dataset.value === activeCategory) ||
+        (c.dataset.type === "diet" && c.dataset.value === activeDiet) ||
+        (c.dataset.type === "tag" && c.dataset.value === activeTag);
+      c.classList.toggle("chip--active", active);
+    });
+  }
+
   // Bei direkt geöffneter Datei (file://, Origin "null") werfen replaceState/
   // pushState eine SecurityError. Die URL-Pflege ist dort Komfort, kein Grund,
   // den Ablauf abzubrechen — der Rest der Seite funktioniert weiter.
@@ -458,6 +498,7 @@
           `<button class="chip" data-type="${c.type}" data-value="${esc(c.value)}">${esc(c.label)}</button>`
       )
       .join("");
+    syncChips();
   }
 
   function applyFilters() {
@@ -476,7 +517,10 @@
   }
 
   function wireEvents() {
-    els.search.addEventListener("input", applyFilters);
+    els.search.addEventListener("input", () => {
+      applyFilters();
+      scheduleSearchUrlWrite();
+    });
 
     els.chips.addEventListener("click", (e) => {
       const btn = e.target.closest(".chip");
@@ -486,14 +530,9 @@
       if (type === "diet") activeDiet = activeDiet === value ? null : value;
       if (type === "tag") activeTag = activeTag === value ? null : value;
 
-      els.chips.querySelectorAll(".chip").forEach((c) => {
-        const active =
-          (c.dataset.type === "category" && c.dataset.value === activeCategory) ||
-          (c.dataset.type === "diet" && c.dataset.value === activeDiet) ||
-          (c.dataset.type === "tag" && c.dataset.value === activeTag);
-        c.classList.toggle("chip--active", active);
-      });
+      syncChips();
       applyFilters();
+      writeFiltersToUrl();
     });
 
     // Bild-Fallback ohne inline onerror (CSP-freundlich): error-Events
@@ -600,6 +639,9 @@
   }
 
   wireEvents();
+
+  // Geteilter Filter-Link: Zustand aus der Query lesen, bevor etwas rendert.
+  readFiltersFromUrl();
 
   // Direkteinstieg über eine Rezept-URL erkennen, bevor irgendetwas rendert.
   if (parseHash()) needsBaseEntry = true;

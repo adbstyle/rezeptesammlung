@@ -359,6 +359,12 @@ main {
   margin-top: 0.5rem;
 }
 
+.detail__total {
+  flex-basis: 100%;
+  font-weight: 500;
+  color: var(--ink);
+}
+
 .detail__grid {
   display: grid;
   grid-template-columns: 1fr 1.4fr;

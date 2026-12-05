@@ -167,13 +167,36 @@
     return `${assetBase}/${img}`;
   }
 
+  // 90 -> "1 Std. 30 Min.", 1500 -> "1 Tag 1 Std." (ab 60 Min. lesbar statt 275 Min.)
+  function formatDuration(min) {
+    const total = Math.round(min);
+    if (total < 60) return `${total} Min.`;
+    const days = Math.floor(total / 1440);
+    const hours = Math.floor((total % 1440) / 60);
+    const mins = total % 60;
+    const parts = [];
+    if (days) parts.push(`${days} ${days === 1 ? "Tag" : "Tage"}`);
+    if (hours) parts.push(`${hours} Std.`);
+    if (mins && !days) parts.push(`${mins} Min.`);
+    return parts.join(" ");
+  }
+
   function timeLabel(recipe) {
     const t = recipe.times || {};
     const parts = [];
-    if (t.prep) parts.push(`${t.prep} Min. vorbereiten`);
-    if (t.cook) parts.push(`${t.cook} Min. kochen`);
-    if (t.rest) parts.push(`${t.rest} Min. ruhen`);
+    if (t.prep) parts.push(`${formatDuration(t.prep)} vorbereiten`);
+    if (t.cook) parts.push(`${formatDuration(t.cook)} kochen`);
+    if (t.rest) parts.push(`${formatDuration(t.rest)} ruhen`);
     return parts.join(" · ");
+  }
+
+  // Gesamtzeit = Vorbereiten + Kochen + Ruhen, also so früh vor dem Essen starten.
+  // Nur sinnvoll, wenn mehr als eine Zeit angegeben ist.
+  function totalLabel(recipe) {
+    const t = recipe.times || {};
+    const given = [t.prep, t.cook, t.rest].filter(Boolean).length;
+    if (given < 2) return "";
+    return `Gesamt ${formatDuration(totalTime(recipe))} – so früh vor dem Essen starten`;
   }
 
   function totalTime(recipe) {
@@ -222,7 +245,7 @@
           <h3 class="rcard__title">${esc(recipe.title)}</h3>
           ${recipe.description ? `<p class="rcard__desc">${esc(recipe.description)}</p>` : ""}
           <div class="rcard__meta">
-            ${tt ? `<span>${tt} Min.</span>` : ""}
+            ${tt ? `<span>${formatDuration(tt)}</span>` : ""}
             ${recipe.difficulty ? `<span>${esc(recipe.difficulty)}</span>` : ""}
             ${recipe.yield && recipe.yield.servings ? `<span>${esc(recipe.yield.servings)} Port.</span>` : ""}
           </div>
@@ -242,6 +265,7 @@
         ${recipe.description ? `<p class="detail__desc">${esc(recipe.description)}</p>` : ""}
         <div class="detail__meta">
           ${timeLabel(recipe) ? `<span>${esc(timeLabel(recipe))}</span>` : ""}
+          ${totalLabel(recipe) ? `<span class="detail__total">${esc(totalLabel(recipe))}</span>` : ""}
           ${recipe.difficulty ? `<span>Schwierigkeit: ${esc(recipe.difficulty)}</span>` : ""}
           ${recipe.yield && recipe.yield.servings ? `<span>${esc(recipe.yield.servings)} Portionen</span>` : ""}
         </div>

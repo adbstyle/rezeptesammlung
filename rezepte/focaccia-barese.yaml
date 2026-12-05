@@ -17,9 +17,9 @@ cuisine: Italien
 keywords: [focaccia, bari, apulien, tomaten, oliven, oregano, hefeteig]
 diet: [vegan, vegetarian, lactose_free]
 difficulty: mittel
-times: { prep: 40, cook: 20, rest: 180 }   # aus dem Video: 1,5 Std. + 30–45 Min. + 30 Min. Ruhe; Knet- und Vorbereitungszeit geschätzt
+times: { prep: 30, cook: 20, rest: 150 }   # aus dem Video: 1,5 Std. + 30–45 Min. + 30 Min. Ruhe; Knet- und Vorbereitungszeit geschätzt
 yield:
-  servings: 12   # 3 Bleche à 45 cm; Portionen geschätzt
+  servings: 4   # 1 Blech à 45 cm; Originalrezept im Video: 2 kg Mehl für 3 Bleche, hier auf ein Drittel umgerechnet
 
 steps:
   - section: Teig
@@ -35,10 +35,10 @@ steps:
       im Winter oder in den Bergen bis zu 2 Stunden, am besten an einem
       warmen Ort.
     ingredients:
-      - { id: mehl, amount: 2, unit: kg, item: Weissmehl Typ 00 }
-      - { id: hefe, amount: 25, unit: g, item: frische Hefe }   # Menge aus Untertitel, unsicher
-      - { id: wasser, amount: 1.5, unit: l, item: kaltes Wasser, note: ca. 75 % Hydration }
-      - { id: zucker, amount: 30, unit: g, item: Zucker }
+      - { id: mehl, amount: 650, unit: g, item: Weissmehl Typ 00 }
+      - { id: hefe, amount: 8, unit: g, item: frische Hefe }   # Video: 25 g auf 2 kg (unsicher), auf ein Drittel umgerechnet
+      - { id: wasser, amount: 490, unit: ml, item: kaltes Wasser, note: ca. 75 % Hydration }
+      - { id: zucker, amount: 10, unit: g, item: Zucker }
       - { id: salz, item: Salz, note: zum Teig }
       - { id: oel, item: Olivenöl extra vergine, note: für den Teig }
 
@@ -53,10 +53,9 @@ steps:
 
   - section: Formen, belegen und backen
     text: >
-      Den Teig in drei gleich grosse Stücke teilen und nochmals kurz
-      durchkneten, damit Luft in den Teig kommt. Abgedeckt weitere 30 bis
-      45 Minuten ruhen lassen. Pro 45-cm-Blech etwa 1 kg Teig verwenden.
-      Das Blech grosszügig mit {oel2} einölen, den Teig darauf mit den
+      Den Teig nochmals kurz durchkneten, damit Luft in den Teig kommt.
+      Abgedeckt weitere 30 bis 45 Minuten ruhen lassen. Ein 45-cm-Blech
+      grosszügig mit {oel2} einölen, den Teig (ca. 1,1 kg) darauf mit den
       Fingerspitzen (nicht mit der ganzen Hand) ausziehen und mit der
       Handfläche glätten. Mit den zerdrückten Tomaten belegen, {oliven}
       gut in den Teig drücken, mit {salz2} und {oregano} bestreuen und mit
@@ -76,7 +75,9 @@ source:
   name: ItaliaSquisita – Focaccia barese (YouTube)
   url: https://www.youtube.com/watch?v=LbmaHF13SRE
 notes: >
-  Menge von Hefe und Salz im Video nicht klar zu verstehen (automatische
-  Untertitel), Hefe daher geschätzt, Salz nach Gefühl. Mit 75 % Hydration
+  Im Video werden 2 kg Mehl für drei Bleche verarbeitet, das Rezept ist hier
+  auf ein Blech umgerechnet. Menge von Hefe und Salz im Video nicht klar zu
+  verstehen (automatische Untertitel), Hefe daher geschätzt, Salz nach
+  Gefühl. Mit 75 % Hydration
   wird die Focaccia ausgesprochen weich, die Tomaten bleiben zerdrückt und
   roh, genau das gibt dem Gericht seine Identität.

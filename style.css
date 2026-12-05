@@ -359,11 +359,49 @@ main {
   margin-top: 0.5rem;
 }
 
-.detail__lead {
-  flex-basis: 100%;
+.rcard__lead--long {
+  color: var(--accent);
   font-weight: 500;
-  color: var(--ink);
 }
+
+.time-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.time-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.time-tile strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+
+.time-tile small,
+.time-tile__label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-soft);
+}
+
+.time-tile__label { text-transform: uppercase; letter-spacing: 0.05em; }
+
+.time-tile--lead {
+  border-color: var(--accent);
+  background: rgba(168, 67, 28, 0.06);
+}
+
+.time-tile--lead .time-tile__label { color: var(--accent); }
 
 .detail__grid {
   display: grid;

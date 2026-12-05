@@ -181,21 +181,37 @@
     return parts.join(" ");
   }
 
-  function timeLabel(recipe) {
-    const t = recipe.times || {};
-    const parts = [];
-    if (t.prep) parts.push(`${formatDuration(t.prep)} vorbereiten`);
-    if (t.cook) parts.push(`${formatDuration(t.cook)} kochen`);
-    if (t.rest) parts.push(`${formatDuration(t.rest)} ruhen`);
-    return parts.join(" · ");
-  }
-
   // Vorlaufzeit (times.lead): so früh vor dem Essen muss man beginnen. Wird je
   // Rezept erfasst und nicht aus prep/cook/rest addiert, weil sich Schritte
   // überlappen (Tomaten vorbereiten, während der Teig geht).
-  function leadLabel(recipe) {
-    const lead = (recipe.times || {}).lead;
-    return lead ? `Vorlaufzeit ${formatDuration(lead)} – so früh vor dem Essen beginnen` : "";
+  // Ab 8 Std. Vorlauf wird die Angabe auf der Karte hervorgehoben («Vortag»).
+  const LONG_LEAD_MIN = 480;
+
+  // Karte: «Vorlauf 3 Std. 20 Min. (davon 2 Std. 30 Min. warten)». Die Klammer
+  // zeigt, dass der grösste Teil Wartezeit ist und nicht Arbeit.
+  function leadCardHtml(recipe) {
+    const t = recipe.times || {};
+    const lead = t.lead || totalTime(recipe);
+    if (!lead) return "";
+    const waiting = t.rest ? ` (davon ${esc(formatDuration(t.rest))} warten)` : "";
+    const cls = lead >= LONG_LEAD_MIN ? "rcard__lead rcard__lead--long" : "rcard__lead";
+    return `<span class="${cls}">Vorlauf ${esc(formatDuration(lead))}${waiting}</span>`;
+  }
+
+  // Detail: Zeit-Kacheln. Vorlauf hervorgehoben; die Ruhezeit hat ihre eigene Kachel.
+  function timeTilesHtml(recipe) {
+    const t = recipe.times || {};
+    const tiles = [];
+    const lead = t.lead || (t.rest ? totalTime(recipe) : 0);
+    if (lead) {
+      tiles.push(`<div class="time-tile time-tile--lead"><span class="time-tile__label">Vorlauf</span><strong>${esc(formatDuration(lead))}</strong></div>`);
+    }
+    [["prep", "Vorbereiten"], ["cook", "Kochen"], ["rest", "Ruhezeit"]].forEach(([key, label]) => {
+      if (t[key]) {
+        tiles.push(`<div class="time-tile"><span class="time-tile__label">${label}</span><strong>${esc(formatDuration(t[key]))}</strong></div>`);
+      }
+    });
+    return tiles.length ? `<div class="time-tiles">${tiles.join("")}</div>` : "";
   }
 
   function totalTime(recipe) {
@@ -233,7 +249,6 @@
   function cardTemplate(recipe) {
     const img = imageUrl(recipe);
     const diet = (recipe.diet || []).map(dietLabel);
-    const tt = (recipe.times || {}).lead || totalTime(recipe);
     return `
       <article class="rcard" data-id="${esc(recipe.id)}" tabindex="0">
         <div class="rcard__media" ${img ? "" : 'data-empty="1"'}>
@@ -244,7 +259,7 @@
           <h3 class="rcard__title">${esc(recipe.title)}</h3>
           ${recipe.description ? `<p class="rcard__desc">${esc(recipe.description)}</p>` : ""}
           <div class="rcard__meta">
-            ${tt ? `<span>${formatDuration(tt)}</span>` : ""}
+            ${leadCardHtml(recipe)}
             ${recipe.difficulty ? `<span>${esc(recipe.difficulty)}</span>` : ""}
             ${recipe.yield && recipe.yield.servings ? `<span>${esc(recipe.yield.servings)} Port.</span>` : ""}
           </div>
@@ -263,11 +278,10 @@
         <h2>${esc(recipe.title)}</h2>
         ${recipe.description ? `<p class="detail__desc">${esc(recipe.description)}</p>` : ""}
         <div class="detail__meta">
-          ${timeLabel(recipe) ? `<span>${esc(timeLabel(recipe))}</span>` : ""}
-          ${leadLabel(recipe) ? `<span class="detail__lead">${esc(leadLabel(recipe))}</span>` : ""}
           ${recipe.difficulty ? `<span>Schwierigkeit: ${esc(recipe.difficulty)}</span>` : ""}
           ${recipe.yield && recipe.yield.servings ? `<span>${esc(recipe.yield.servings)} Portionen</span>` : ""}
         </div>
+        ${timeTilesHtml(recipe)}
       </div>
       <div class="detail__grid">
         <div class="detail__ingredients">

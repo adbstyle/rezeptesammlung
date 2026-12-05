@@ -1,0 +1,73 @@
+id: mortadella-ricotta-pistazien-pizza
+title: Pizza mit Mortadella, Ricotta und Pistazien
+description: >
+  Pizza mit Mozzarella, die nach dem Backen mit Mortadella-Röschen,
+  Ricotta-Klecksen, gehackten Pistazien und etwas Olivenöl belegt wird.
+  Cremig, salzig-zart und knusprig zugleich.
+lang: de
+author: My Husband Makes Pies
+date_published: 2026-12-05   # Erfassungsdatum (Quelle: 29.07.2025)
+images: [images/mortadella-ricotta-pistazien-pizza.jpg]
+image_credit:
+  name: My Husband Makes Pies
+  url: https://myhusbandmakespies.com/mortadella-ricotta-pistachio-pizza/
+category: Hauptgericht
+cuisine: Italien
+keywords: [pizza, mortadella, ricotta, pistazien, mozzarella]
+difficulty: mittel
+times: { prep: 20, cook: 10, rest: 30, lead: 60 }   # ohne Teig; rest = Ofen vorheizen (mind. 30 Min.), Zeiten geschätzt
+yield:
+  servings: 2
+
+steps:
+  - section: Vorbereiten
+    text: >
+      Den frischen {mozzarella} in einer Schüssel auf einem Küchenpapier
+      abtropfen lassen. {mozzarella2} reiben oder zupfen und beiseitestellen.
+      {ricotta} für den Schluss bereitstellen, auf Wunsch kurz glattrühren.
+      {mortadella} zu lockeren Röschen oder Bändern falten und beiseitelegen.
+      {pistazien} grob hacken, sie sollen noch knackig sein.
+    ingredients:
+      - { id: mozzarella, amount: 60, unit: g, item: frischer Mozzarella }   # Mengen: Richtwert aus Vergleichsrezepten
+      - { id: mozzarella2, amount: 40, unit: g, item: "Mozzarella (fest, zum Reiben)" }
+      - { id: ricotta, amount: 60, unit: g, item: Ricotta }
+      - { id: mortadella, amount: 50, unit: g, item: Mortadella, note: hauchdünn geschnitten }
+      - { id: pistazien, amount: 15, unit: g, item: Pistazien }
+
+  - section: Backen
+    text: >
+      Pizzastahl oder -stein im Ofen auf höchster Stufe mindestens 30
+      Minuten vorheizen. {teig} auf einer leicht bemehlten Fläche von Hand
+      ausziehen, auf einen bemehlten Pizzaschieber legen und dünn mit
+      {olivenoel} beträufeln. Beide Mozzarellasorten gleichmässig verteilen,
+      die Stücke etwa 2 cm gross und mit mindestens 1,5 cm Abstand. Die
+      Pizza auf den heissen Stahl oder Stein geben und 7 bis 10 Minuten
+      backen.
+    ingredients:
+      - { id: teig, amount: 1, item: Pizzateig-Ball }
+      - { id: olivenoel, amount: 1, unit: TL, item: Olivenöl extra vergine }
+
+  - section: Belegen
+    text: >
+      Die Pizza aus dem Ofen nehmen, die Mortadella gleichmässig darauf
+      verteilen und grosszügige Klecks Ricotta dazwischensetzen. Mit den
+      gehackten Pistazien bestreuen und mit etwas {olivenoel} beträufeln.
+      In Stücke schneiden und sofort servieren.
+    ingredients:
+      - { id: olivenoel, amount: 1, unit: TL, item: Olivenöl extra vergine }
+
+equipment: [Pizzastahl oder Pizzastein, Pizzaschieber]
+source:
+  name: My Husband Makes Pies
+  url: https://myhusbandmakespies.com/mortadella-ricotta-pistachio-pizza/
+notes: >
+  Die Quelle nennt keine Mengen. Die Mengen sind Richtwerte für eine Pizza
+  (zwei Personen), abgeleitet aus Vergleichsrezepten mit Angaben (Papa liebt
+  Pizza, Zimtliebe, WMF): rund 40 bis 50 g Mortadella, 10 bis 15 g Pistazien
+  und 60 bis 100 g Mozzarella pro Pizza; Ricotta analog zu Burrata oder
+  Stracciatella mit etwa 60 g. Der Teig wurde mit kalter Führung zubereitet (72 Stunden
+  Gare bei Raumtemperatur); das Teigrezept ist nicht Teil dieses Rezepts, die
+  Vorlaufzeit gilt für einen fertig gegangenen Teig. Im Pizzaofen im Garten
+  bei 450 bis 500 °C Steintemperatur backt die Pizza in 60 bis 90 Sekunden,
+  dabei alle 10 bis 15 Sekunden drehen. Passt gut zu Prosecco oder kaltem
+  Weisswein.

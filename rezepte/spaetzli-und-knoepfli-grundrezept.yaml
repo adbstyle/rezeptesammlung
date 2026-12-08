@@ -1,0 +1,58 @@
+id: spaetzli-und-knoepfli-grundrezept
+title: Spätzli und Knöpfli (Grundrezept)
+description: >
+  Selbst gemachte Spätzli oder Knöpfli: Es braucht etwas Geduld und
+  Fingerspitzengefühl, aber das Resultat macht den Aufwand wett. Mit einem
+  Knöpflisieb geht es einfacher.
+lang: de
+author: Betty Bossi
+date_published: 2026-12-08   # Erfassungsdatum
+images: [images/spaetzli-und-knoepfli-grundrezept.jpg]
+image_credit:
+  name: Betty Bossi
+  url: https://www.bettybossi.ch/de/rezepte/rezept/spatzli-und-knopfli-grundrezept-10001757/
+category: Beilage
+cuisine: Schweiz
+keywords: [spätzli, knöpfli, teigwaren, grundrezept, eier]
+diet: [vegetarian]
+difficulty: mittel
+times: { prep: 30, rest: 30, lead: 60 }
+yield:
+  servings: 4   # als Beilage für 4–6 Personen, ergibt ca. 1 kg
+
+steps:
+  - section: Teig
+    text: >
+      {mehl}, {knoepflimehl} und {salz} in einer Schüssel mischen, in der
+      Mitte eine Mulde eindrücken. {milchwasser} und {eier} verrühren, nach
+      und nach unter Rühren in die Mulde giessen, mit einer Kelle mischen
+      und so lange klopfen, bis der Teig glänzt und Blasen wirft. Zugedeckt
+      bei Raumtemperatur ca. 30 Minuten quellen lassen.
+    ingredients:
+      - { id: mehl, amount: 300, unit: g, item: Mehl }
+      - { id: knoepflimehl, amount: 200, unit: g, item: Knöpflimehl }
+      - { id: salz, amount: 1.5, unit: TL, item: Salz }
+      - { id: milchwasser, amount: 3, unit: dl, item: Milchwasser, note: "1/2 Milch, 1/2 Wasser" }
+      - { id: eier, amount: 5, item: frische Eier }
+
+  - section: Spätzli oder Knöpfli formen
+    text: >
+      Spätzli: Den Teig portionenweise auf einem nassen Stielbrettchen
+      ausstreichen. Mit dem Rücken eines langen Messers oder dem
+      Teighörnchen schmale Teigstreifen vom Brettchen direkt ins leicht
+      siedende {salzwasser} schneiden. Knöpfli: Den Teig portionenweise
+      durchs Knöpflisieb direkt ins leicht siedende Salzwasser streichen.
+      Spätzli oder Knöpfli ziehen lassen, sobald sie an die Oberfläche
+      steigen, mit einer Schaumkelle herausnehmen, abtropfen und warm
+      stellen.
+    ingredients:
+      - { id: salzwasser, item: Salzwasser, note: siedend }
+
+equipment: [Stielbrettchen, Teighörnchen, Knöpflisieb, Schaumkelle]
+source:
+  name: Betty Bossi – Spätzli und Knöpfli (Grundrezept)
+  url: https://www.bettybossi.ch/de/rezepte/rezept/spatzli-und-knopfli-grundrezept-10001757/
+notes: >
+  Tipp: Spätzli oder Knöpfli in warmer Butter heiss werden lassen und nach
+  Belieben mit gehackten Kräutern verfeinern. Die Vorlaufzeit (60 Min.)
+  entspricht der Gesamtzeit der Quelle.

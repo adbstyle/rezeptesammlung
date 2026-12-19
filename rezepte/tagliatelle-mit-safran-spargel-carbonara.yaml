@@ -1,0 +1,70 @@
+id: tagliatelle-mit-safran-spargel-carbonara
+title: Tagliatelle mit Safran – Spargel-Carbonara, Guanciale, Kräuter
+description: >
+  Frische Tagliatelle mit grünen Spargeln, knusprigem Guanciale und vielen
+  Kräutern in einer Safran-Carbonara aus Eigelb, saurem Halbrahm und Zitrone.
+lang: de
+author: Anna Pearson, Catherine Pearson
+date_published: 2026-12-19   # Buchrezept ohne Datum — Erfassungsdatum
+images: [images/tagliatelle-mit-safran-spargel-carbonara.jpg]
+image_credit: { name: "Pearson & Pearson, Pasta (Buchfoto)" }
+category: Hauptgericht
+cuisine: italienisch
+season: [fruehling]
+keywords: [pasta, tagliatelle, spargel, carbonara, safran, guanciale]
+difficulty: mittel
+times: { prep: 60, cook: 15 }
+yield: { servings: 4 }
+steps:
+  - text: >
+      Aus {mehl}, {griess}, {eier} und {wasser} einen Pastateig zubereiten und
+      daraus Tagliatelle herstellen.
+    ingredients:
+      - { id: mehl, amount: 150, unit: g, item: Weissmehl }
+      - { id: griess, amount: 70, unit: g, item: Hartweizengriess/-dunst }
+      - { id: eier, amount: 2, item: Eier }
+      - { id: wasser, amount: 1, unit: EL, item: lauwarmes Wasser }
+  - text: >
+      Die holzigen Enden der {spargeln} wegschneiden, die Stangen schräg in
+      Stücke schneiden, die Spitzen ganz lassen. {guanciale} in feine Streifen
+      schneiden. {kraeuter} grob hacken.
+    ingredients:
+      - { id: spargeln, amount: 400, unit: g, item: dünne grüne Spargeln }
+      - { id: guanciale, amount: 100, unit: g, item: Guanciale, note: "3 mm dünn geschnitten; alternativ normaler Speck" }
+      - { id: kraeuter, item: Kräuter, note: "viele, z. B. Basilikum, glatte Petersilie, Thymian, Oregano, Majoran, Bohnenkraut" }
+  - section: Sauce
+    text: >
+      {eigelb}, {halbrahm}, den frisch geriebenen {kaese}, die fein
+      abgeriebene Schale von {zitrone} und 1 EL Zitronensaft verrühren. {safran}
+      daruntermischen. Mit {salz} und viel grob gemahlenem {pfeffer}
+      abschmecken.
+    ingredients:
+      - { id: eigelb, amount: 3, item: Eigelb }
+      - { id: halbrahm, amount: 150, unit: g, item: saurer Halbrahm }
+      - { id: kaese, amount: 70, unit: g, item: Extrahartkäse, note: z. B. Sbrinz }
+      - { id: zitrone, amount: 0.5, item: Zitrone }
+      - { id: safran, amount: 1, item: Briefchen gemahlener Safran }
+      - { id: salz, item: Salz }
+      - { id: pfeffer, item: Pfeffer }
+  - text: >
+      In einem grossen Topf reichlich Wasser zum Kochen bringen und gut salzen.
+  - text: >
+      In einer grossen Bratpfanne die Guanciale-Streifen bei mittlerer Hitze
+      langsam knusprig braten. Die Spargelstücke dazugeben, {knoblauch}
+      dazupressen und leicht salzen. Die Spargeln bei mittlerer Hitze in ca.
+      3 Minuten gabelzart dünsten. Die Kräuter zugeben, alles mischen, mit Salz
+      abschmecken und die Pfanne vom Herd nehmen.
+    ingredients:
+      - { id: knoblauch, amount: 1, item: Knoblauchzehe }
+  - text: >
+      Die Tagliatelle in ca. 1 Minute al dente kochen, abgiessen und dabei etwas
+      Kochwasser auffangen. Pasta, etwas Kochwasser und die Sauce zu den
+      Spargeln geben. Unter Rühren alles nochmals ganz kurz erhitzen. Vorsicht:
+      Das Ei darf nicht stocken. Auf Teller verteilen und mit frisch geriebenem
+      {kaese_servieren} servieren.
+    ingredients:
+      - { id: kaese_servieren, item: Extrahartkäse }
+notes: >
+  Im Buch werden ca. 40 Safranfäden 15 Minuten im lauwarmen Wasser eingeweicht
+  und in den Teig gegeben. Hier stattdessen 1 Briefchen Safran in der Sauce.
+source: { name: "Anna & Catherine Pearson, Pasta" }

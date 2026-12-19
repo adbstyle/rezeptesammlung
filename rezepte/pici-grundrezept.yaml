@@ -1,0 +1,53 @@
+id: pici-grundrezept
+title: Pici (Grundrezept)
+description: >
+  Toskanische, von Hand gerollte Pasta aus Hartweizengriess und Wasser: dicker
+  als Spaghetti und gern etwas unförmig.
+lang: de
+author: Anna Pearson, Catherine Pearson
+date_published: 2026-12-19   # Buchrezept ohne Datum — Erfassungsdatum
+images: [images/pici-grundrezept.jpg]
+image_credit: { name: Anbinh Pho / Unsplash, license: Unsplash License, url: "https://unsplash.com/photos/hSU3YyEZ62c" }
+category: Beilage
+cuisine: italienisch
+keywords: [pasta, pici, hartweizengriess, grundrezept]
+diet: [vegan]
+difficulty: mittel
+times: { prep: 60, cook: 3 }
+yield: { servings: 4 }
+steps:
+  - text: >
+      Aus {griess} und {wasser} einen Teig für Hartweizenpasta zubereiten
+      (Verhältnis 100 g Griess zu 50 g Wasser). Wer mag, ersetzt wie in der
+      Toskana pro 200 g Griess 1 TL Wasser durch {olivenoel}; das macht den Teig
+      geschmeidiger.
+    ingredients:
+      - { id: griess, amount: 400, unit: g, item: Hartweizengriess/-dunst }
+      - { id: wasser, amount: 200, unit: ml, item: Wasser }
+      - { id: olivenoel, amount: 2, unit: TL, item: Olivenöl, note: "nach Belieben, ersetzt gleich viel Wasser" }
+  - section: Formen
+    text: >
+      Methode 1: Mit einem Teigabstecher aus Metall direkt von der Teigkugel
+      ein Stück Teig abschneiden. Quer vor sich auf die unbemehlte Arbeitsfläche
+      legen und durch Vor- und Zurück- sowie Hin- und Herbewegen beider
+      Handflächen mit etwas Druck zu einem 3–4 mm dünnen und ca. 30 cm langen
+      Strang rollen.
+  - text: >
+      Methode 2: Den Teig 5 mm dünn auswallen, in 5 mm breite und 15 cm lange
+      Streifen schneiden und mit einem sauberen Küchentuch zudecken. Jeden
+      Streifen wie in Methode 1 zu einem Pico rollen.
+  - text: >
+      Die Pici laufend in etwas {griess_bestreuen} wenden und nebeneinander auf
+      ein mit Backpapier belegtes, mit Griess bestreutes Blech legen. Mit einem
+      sauberen Küchentuch zudecken. Werden sie mehrere Stunden im Voraus
+      gemacht, im Kühlschrank aufbewahren.
+    ingredients:
+      - { id: griess_bestreuen, item: Hartweizengriess/-dunst zum Bestreuen }
+  - text: >
+      In reichlich gesalzenem Wasser je nach Dicke ca. 3 Minuten kochen.
+notes: >
+  Mit Frischhaltefolie zugedeckt 1–2 Tage im Kühlschrank haltbar. Wegen ihrer
+  langen, dünnen und unregelmässigen Form eignen sich Pici weder zum
+  Einfrieren noch zum Trocknen. Klassisch mit Cacio e pepe (Pecorino,
+  schwarzer Pfeffer).
+source: { name: "Anna & Catherine Pearson, Pasta" }

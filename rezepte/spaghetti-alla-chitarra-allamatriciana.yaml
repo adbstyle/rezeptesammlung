@@ -1,0 +1,59 @@
+id: spaghetti-alla-chitarra-allamatriciana
+title: Spaghetti alla chitarra all'amatriciana – Speck-Tomaten-Sugo
+description: >
+  Hausgemachte Spaghetti alla chitarra mit einem fein pürierten Sugo aus
+  Bratspeck, Zwiebel und Pelati, nach der Version des «Ristorante Italia» in
+  Zürich.
+lang: de
+author: Anna Pearson, Catherine Pearson
+date_published: 2026-12-19   # Buchrezept ohne Datum — Erfassungsdatum
+images: [images/spaghetti-alla-chitarra-allamatriciana.jpg]
+image_credit: { name: Danijela Prijovic / Unsplash, license: Unsplash License, url: "https://unsplash.com/photos/qits91IZv1o" }
+category: Hauptgericht
+cuisine: italienisch
+keywords: [pasta, spaghetti, amatriciana, speck, tomaten]
+difficulty: mittel
+times: { prep: 60, cook: 50 }
+yield: { servings: 4 }
+steps:
+  - text: >
+      Aus {griess} und {wasser} einen Pastateig zubereiten.
+    ingredients:
+      - { id: griess, amount: 300, unit: g, item: Hartweizengriess/-dunst }
+      - { id: wasser, amount: 120, unit: ml, item: Wasser }
+  - section: Sugo
+    text: >
+      {speck} in Streifen und {zwiebel} fein schneiden. Einen Topf erhitzen,
+      den Speck hineingeben und anbraten, bis er etwas Farbe annimmt. Die Hitze
+      reduzieren, die Zwiebel zugeben und bei schwacher Hitze in ca. 15 Minuten
+      weich dünsten, ohne dass sie Farbe annimmt.
+    ingredients:
+      - { id: speck, amount: 80, unit: g, item: Bratspeck }
+      - { id: zwiebel, amount: 1, item: grosse Zwiebel }
+  - text: >
+      {pelati} von Hand zerdrücken und zugeben. Nach Geschmack mit wenig
+      {chili} würzen. Leicht salzen und zugedeckt 30 Minuten köcheln, dann
+      15 Minuten ohne Deckel fertig kochen.
+    ingredients:
+      - { id: pelati, amount: 800, unit: g, item: ganze Pelati }
+      - { id: chili, amount: 2, unit: Prise, item: Chiliflocken }
+  - text: >
+      {butter} zufügen und die Sauce mit dem Pürierstab fein mixen. Mit {salz}
+      abschmecken.
+    ingredients:
+      - { id: butter, amount: 15, unit: g, item: Butter }
+      - { id: salz, item: Salz }
+  - text: >
+      {pecorino} reiben. Aus dem Teig Spaghetti alla chitarra herstellen.
+    ingredients:
+      - { id: pecorino, amount: 100, unit: g, item: Pecorino }
+  - text: >
+      In einem grossen Topf reichlich Wasser zum Kochen bringen und gut salzen.
+      Die Spaghetti in ca. 2 Minuten al dente kochen, abgiessen und dabei etwas
+      Kochwasser auffangen. Die Pasta zurück in den Topf geben, den nochmals
+      erhitzten Sugo, den Pecorino und bei Bedarf etwas Kochwasser zugeben.
+      Alles gut mischen, auf Teller verteilen und servieren.
+notes: >
+  Rezept von Mischa Käser, Küchenchef des «Ristorante Italia» in Zürich, wo
+  die Spaghetti nur «Ama» heissen.
+source: { name: "Anna & Catherine Pearson, Pasta" }

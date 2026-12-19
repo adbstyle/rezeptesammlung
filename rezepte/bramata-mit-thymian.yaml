@@ -1,0 +1,49 @@
+id: bramata-mit-thymian
+title: Bramata mit Thymian
+description: >
+  Sämige Bramata mit Schalotten und Thymian, in Milch und Gemüsebouillon gekocht und mit
+  knusprigem Thymian in Butter angerichtet. Passt zu Fleischgerichten.
+lang: de
+author: Betty Bossi
+date_published: 2023-01-05
+images: [images/bramata-mit-thymian.jpg]
+image_credit: { name: laura adai / Unsplash, license: Unsplash License, url: "https://unsplash.com/photos/ktgTwsgHlIU" }
+category: Beilage
+keywords: [bramata, polenta, maisgriess, thymian]
+diet: [vegetarian, gluten_free]
+difficulty: einfach
+times: { prep: 10, cook: 50 }
+yield: { servings: 4 }
+steps:
+  - text: >
+      {schalotten} und {knoblauch} schälen, beides fein hacken. Von {thymian}
+      die Blättchen abzupfen. {butter} in einer Pfanne warm werden lassen.
+      Schalotten, Knoblauch und Thymian ca. 2 Minuten andämpfen. {milch} und
+      {bouillon} dazugiessen und aufkochen.
+    ingredients:
+      - { id: schalotten, amount: 2, item: Schalotten }
+      - { id: knoblauch, amount: 1, item: Knoblauchzehe }
+      - { id: thymian, amount: 2, unit: Zweig, item: Thymian }
+      - { id: butter, amount: 1, unit: EL, item: Butter }
+      - { id: milch, amount: 625, unit: ml, item: Milch }
+      - { id: bouillon, amount: 625, unit: ml, item: Gemüsebouillon }
+  - text: >
+      {bramata} einrühren, die Hitze reduzieren und unter häufigem Rühren bei
+      kleinster Hitze ca. 50 Minuten zu einem dicken Brei köcheln. Mit {salz}
+      und {pfeffer} würzen.
+    ingredients:
+      - { id: bramata, amount: 250, unit: g, item: grobkörniger Maisgriess (Bramata) }
+      - { id: salz, item: Salz }
+      - { id: pfeffer, item: Pfeffer }
+  - text: >
+      {butter2} in einer Bratpfanne warm werden lassen. {thymian2} dazugeben und
+      braten, bis er knusprig ist. Die Butter unter die Polenta rühren, den
+      Thymian auf der Polenta anrichten.
+    ingredients:
+      - { id: butter2, amount: 2, unit: EL, item: Butter }
+      - { id: thymian2, amount: 4, unit: Zweig, item: Thymian }
+notes: >
+  Mit halb Milch, halb Gemüsebouillon gekocht statt nur mit Bouillon.
+  Für 3 Personen passen 187 g Bramata und 1 l Flüssigkeit (500 ml Milch,
+  500 ml Bouillon). Frisch gekocht schmeckt Polenta am besten.
+source: { name: Betty Bossi, url: "https://www.bettybossi.ch/de/rezepte/rezept/bramata-mit-thymian-10006914/" }

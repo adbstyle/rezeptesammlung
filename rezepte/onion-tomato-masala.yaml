@@ -1,0 +1,63 @@
+id: onion-tomato-masala
+title: Onion-Tomato Masala (Grundrezept)
+description: >
+  Langsam karamellisierte Zwiebeln mit Knoblauch, Ingwer, Chili und Tomaten.
+  Würzbasis für Mattar Paneer und andere Currys, hält sich gut im Kühlschrank
+  und im Tiefkühler.
+lang: de
+author: Shamil Thakrar, Kavi Thakrar, Naved Nasir
+date_published: 2026-12-19   # Buchrezept ohne Datum — Erfassungsdatum
+images: [images/onion-tomato-masala.jpg]
+image_credit: { name: Vishnu Vk / Unsplash, license: Unsplash License, url: "https://unsplash.com/photos/Y8D0t9baHJw" }
+category: Beilage
+cuisine: indisch
+keywords: [masala, zwiebeln, tomaten, curry, grundrezept]
+diet: [vegan, gluten_free]
+difficulty: mittel
+times: { prep: 20, cook: 60 }
+yield: { servings: 4, description: ca. 450 g }
+steps:
+  - text: >
+      Eine tiefe, schwere Bratpfanne bei mittlerer bis hoher Hitze warm werden
+      lassen. {oel} hineingeben, einige Sekunden erwärmen, dann {zwiebeln}
+      dazugeben. Sie sollen im Öl zügig köcheln, ohne zu stark zu brutzeln, und
+      dürfen nicht anbrennen. Das Wasser, das sie abgeben, verdampft rasch.
+    ingredients:
+      - { id: oel, amount: 300, unit: ml, item: Pflanzenöl }
+      - { id: zwiebeln, amount: 1.2, unit: kg, item: weisse Zwiebeln, note: fein und gleichmässig gewürfelt }
+  - text: >
+      Die Zwiebeln unter sehr häufigem, fast ständigem Rühren tiefbraun
+      karamellisieren. Bei Bedarf einen Schuss Wasser dazugeben, damit nichts
+      anbrennt. Sie sind fertig, wenn sie weich und tiefbraun sind, ohne
+      verbrannt oder bitter zu schmecken. Das dauert ca. 25–30 Minuten.
+  - text: >
+      {knoblauch} und {ingwer} dazugeben und unter fast ständigem Rühren
+      hellgoldbraun anbraten.
+    ingredients:
+      - { id: knoblauch, amount: 35, unit: g, item: Knoblauchpaste, note: frischer Knoblauch fein gerieben }
+      - { id: ingwer, amount: 30, unit: g, item: Ingwerpaste, note: frischer Ingwer fein gerieben }
+  - text: >
+      {chili}, {tomatenpueree} und {salz} dazugeben und 2 Minuten anbraten.
+    ingredients:
+      - { id: chili, amount: 1.75, unit: TL, item: Deggi-Mirch-Chilipulver, note: oder mildes Chilipulver mit etwas Paprika }
+      - { id: tomatenpueree, amount: 30, unit: g, item: Tomatenpüree }
+      - { id: salz, amount: 2, unit: TL, item: feines Meersalz }
+  - text: >
+      {tomaten} dazugeben, gut umrühren und unter sehr regelmässigem Rühren
+      ca. 20 Minuten kochen. Die Tomaten sollen ganz zerfallen und im Öl leicht
+      karamellisieren. Wird es vorher zu trocken, 1–2 EL Wasser dazugeben und
+      weiterkochen.
+    ingredients:
+      - { id: tomaten, amount: 600, unit: g, item: gehackte Tomaten, note: reif und aromatisch oder gute Dosenware }
+  - text: >
+      Was nicht sofort gebraucht wird, in ein sauberes Glas füllen, zugedeckt
+      abkühlen lassen und im Kühlschrank innert einer Woche aufbrauchen. Oder
+      abgekühlt in praktischen Portionen tiefkühlen.
+notes: >
+  Grundlage für [Mattar Paneer](#/mattar-paneer). Die Ölmenge nicht
+  reduzieren: Sie braucht es zum Karamellisieren, und im Glas schützt sie das
+  Masala als luftdichte Schicht. Das Öl beim Verwenden abschöpfen und z. B.
+  für Spiegeleier brauchen. Verbrannte Zwiebeln machen das Masala bitter, dann
+  neu beginnen. Hält etwa eine Woche im Kühlschrank und mehrere Monate im
+  Tiefkühler.
+source: { name: "Dishoom – From Bombay with Love, S. 354" }

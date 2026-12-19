@@ -1,0 +1,81 @@
+id: makhani-sauce
+title: Makhani-Sauce (Grundrezept)
+description: >
+  Reichhaltige, cremige Tomaten-Butter-Sauce mit knusprigem Knoblauch, ganzen
+  Gewürzen und Bockshornklee. Basis für Chicken Ruby (Butter Chicken).
+lang: de
+author: Shamil Thakrar, Kavi Thakrar, Naved Nasir
+date_published: 2026-12-19   # Buchrezept ohne Datum — Erfassungsdatum
+images: [images/makhani-sauce.jpg]
+image_credit: { name: "Dishoom – From Bombay with Love (Buchfoto)" }
+category: Beilage
+cuisine: indisch
+keywords: [makhani, sauce, tomaten, butter, curry, grundrezept]
+diet: [vegetarian, gluten_free]
+difficulty: mittel
+times: { prep: 15, cook: 70 }
+yield: { servings: 4, description: "1 Menge, reicht für Chicken Ruby (4 Personen)" }
+steps:
+  - text: >
+      {knoblauch} fein hacken. Einen grossen Topf bei mittlerer bis hoher Hitze
+      warm werden lassen und {oel} hineingeben. Den gehackten Knoblauch darin
+      ca. 7–8 Minuten hellbraun und leicht knusprig braten. Mit einer
+      Schaumkelle herausnehmen und auf Küchenpapier abtropfen lassen. Das Öl im
+      Topf lassen.
+    ingredients:
+      - { id: knoblauch, amount: 15, unit: g, item: Knoblauch }
+      - { id: oel, amount: 175, unit: ml, item: Pflanzenöl }
+  - text: >
+      {knoblauch2} und {ingwer} auf einer feinen Reibe zu einer Paste reiben
+      oder im Mörser zerstossen.
+    ingredients:
+      - { id: knoblauch2, amount: 20, unit: g, item: Knoblauch, note: zusammen mit dem Knoblauch oben 8–9 Zehen }
+      - { id: ingwer, amount: 20, unit: g, item: frischer Ingwer }
+  - text: >
+      {tomaten} im Mixer fein pürieren.
+    ingredients:
+      - { id: tomaten, amount: 800, unit: g, item: gehackte Tomaten, note: frisch oder gute Dosenware }
+  - text: >
+      Den Topf mit dem Öl wieder bei mittlerer bis hoher Hitze erhitzen.
+      {lorbeer}, {kardamom_gruen}, {kardamom_schwarz} und {zimt} hineingeben
+      und unter regelmässigem Rühren 1 Minute knistern lassen.
+    ingredients:
+      - { id: lorbeer, amount: 2, unit: Blatt, item: Lorbeer }
+      - { id: kardamom_gruen, amount: 6, item: grüne Kardamomkapseln }
+      - { id: kardamom_schwarz, amount: 2, item: schwarze Kardamomkapseln }
+      - { id: zimt, amount: 2, item: Zimtstangen }
+  - text: >
+      Hitze reduzieren, die Knoblauch-Ingwer-Paste dazugeben und 5 Minuten
+      braten, bis sie bräunt, aber nicht anbrennt.
+  - text: >
+      Tomaten, {salz} und {chili} dazugeben. Kräftig aufkochen und unter
+      regelmässigem Rühren ca. 30 Minuten auf die Hälfte einkochen, ohne dass
+      etwas ansetzt.
+    ingredients:
+      - { id: salz, amount: 2, unit: TL, item: feines Meersalz }
+      - { id: chili, amount: 1.5, unit: TL, item: Deggi-Mirch-Chilipulver, note: oder mildes Chilipulver mit etwas Paprika }
+  - text: >
+      {butter} dazugeben und weitere 5 Minuten köcheln.
+    ingredients:
+      - { id: butter, amount: 30, unit: g, item: Butter }
+  - text: >
+      {garam_masala}, {zucker}, {honig}, {kreuzkuemmel}, den knusprigen
+      Knoblauch, {bockshornklee} und {dill} dazugeben und weitere 15 Minuten
+      köcheln.
+    ingredients:
+      - { id: garam_masala, amount: 1, unit: TL, item: Garam Masala }
+      - { id: zucker, amount: 20, unit: g, item: Zucker }
+      - { id: honig, amount: 1, unit: EL, item: flüssiger Honig }
+      - { id: kreuzkuemmel, amount: 1, unit: TL, item: gemahlener Kreuzkümmel }
+      - { id: bockshornklee, amount: 1, unit: TL, item: getrocknete Bockshornkleeblätter, note: zwischen den Fingern zu Pulver zerrieben }
+      - { id: dill, amount: 0.5, unit: TL, item: frischer Dill }
+  - text: >
+      Wird die Sauce gleich verwendet, {rahm} dazugeben und 5 Minuten sanft
+      köcheln, dann ist sie bereit. Sonst abkühlen lassen, zugedeckt kühl
+      stellen und den Rahm erst beim Aufwärmen dazugeben.
+    ingredients:
+      - { id: rahm, amount: 80, unit: ml, item: Doppelrahm }
+notes: >
+  Grundlage für [Chicken Ruby](#/chicken-ruby). Lässt sich gut am Vortag
+  zubereiten.
+source: { name: "Dishoom – From Bombay with Love, S. 360" }

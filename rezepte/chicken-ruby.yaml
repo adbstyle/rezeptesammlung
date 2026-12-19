@@ -1,0 +1,62 @@
+id: chicken-ruby
+title: Chicken Ruby
+description: >
+  Die Dishoom-Version von Butter Chicken: marinierte, gegrillte Pouletschenkel
+  in cremiger Makhani-Sauce, mit Ingwer, Koriander und Granatapfelkernen.
+lang: de
+author: Shamil Thakrar, Kavi Thakrar, Naved Nasir
+date_published: 2026-12-19   # Buchrezept ohne Datum — Erfassungsdatum
+images: [images/chicken-ruby.jpg]
+image_credit: { name: "Dishoom – From Bombay with Love (Buchfoto)" }
+category: Hauptgericht
+cuisine: indisch
+keywords: [curry, butter chicken, poulet, makhani]
+diet: [gluten_free]
+difficulty: mittel
+times: { prep: 20, cook: 20, lead: 360 }
+yield: { servings: 4 }
+steps:
+  - text: >
+      Für die Marinade {ingwer}, {knoblauch}, {salz}, {chili}, {kreuzkuemmel},
+      {garam_masala}, {limette}, {oel} und {joghurt} im Mixer zu einer glatten
+      Paste mixen und in eine Schüssel geben.
+    ingredients:
+      - { id: ingwer, amount: 10, unit: g, item: frischer Ingwer, note: gehackt }
+      - { id: knoblauch, amount: 20, unit: g, item: Knoblauch, note: "5–6 Zehen, gehackt" }
+      - { id: salz, amount: 5, unit: g, item: feines Meersalz }
+      - { id: chili, amount: 1, unit: TL, item: Deggi-Mirch-Chilipulver, note: oder mildes Chilipulver mit etwas Paprika }
+      - { id: kreuzkuemmel, amount: 1.5, unit: TL, item: gemahlener Kreuzkümmel }
+      - { id: garam_masala, amount: 0.5, unit: TL, item: Garam Masala }
+      - { id: limette, amount: 2, unit: TL, item: Limettensaft }
+      - { id: oel, amount: 2, unit: TL, item: Pflanzenöl }
+      - { id: joghurt, amount: 75, unit: g, item: griechischer Joghurt, note: vollfett }
+  - text: >
+      {poulet} in 4 cm grosse Stücke schneiden, zur Marinade geben und wenden,
+      bis alles bedeckt ist. Zugedeckt im Kühlschrank 6–24 Stunden marinieren.
+    ingredients:
+      - { id: poulet, amount: 700, unit: g, item: Pouletschenkel, note: ohne Haut und Knochen }
+  - text: >
+      Den Grill (Oberhitze) auf mittlere bis hohe Stufe vorheizen. Das
+      marinierte Poulet auf den Rost über der Grillschale legen, mit {butter}
+      bestreichen und 8–10 Minuten grillen, bis es durchgegart und schön
+      angeröstet ist.
+    ingredients:
+      - { id: butter, amount: 20, unit: g, item: ungesalzene Butter, note: geschmolzen }
+  - text: >
+      Einen grossen Topf bei mittlerer bis niedriger Hitze warm werden lassen.
+      {makhani}, {rahm} und das gegrillte Poulet hineingeben und 10 Minuten
+      ganz sanft köcheln.
+    ingredients:
+      - { id: makhani, amount: 1, item: Menge Makhani-Sauce, note: siehe Rezept Makhani-Sauce }
+      - { id: rahm, amount: 50, unit: ml, item: Doppelrahm }
+  - text: >
+      Das Curry mit {ingwer_stifte}, {koriander} und {granatapfel} garnieren und
+      mit einer Schale gedämpftem Reis servieren.
+    ingredients:
+      - { id: ingwer_stifte, item: Ingwer in feinen Stiften }
+      - { id: koriander, item: Koriandergrün, note: gehackt }
+      - { id: granatapfel, amount: 1, unit: EL, item: Granatapfelkerne }
+notes: >
+  Die Sauce kommt aus einem eigenen Rezept: [Makhani-Sauce](#/makhani-sauce).
+  Sie lässt sich am Vortag kochen, dann den Rahm erst beim Aufwärmen dazugeben.
+source: { name: "Dishoom – From Bombay with Love, S. 208–209" }

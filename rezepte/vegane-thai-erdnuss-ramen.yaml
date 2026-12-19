@@ -1,0 +1,64 @@
+id: vegane-thai-erdnuss-ramen
+title: Vegane Thai-Erdnuss-Ramen
+description: Cremige Erdnuss-Currysuppe mit Ramen, Gemüse und knusprigem Tofu.
+lang: de
+author: Fooby
+date_published: 2026-12-13
+images: [images/vegane-thai-erdnuss-ramen.jpg]
+image_credit: { name: Fooby }
+category: Hauptgericht
+dish_type: Suppe
+cuisine: Thailand
+diet: [vegan]
+difficulty: einfach
+times: { prep: 30 }
+yield: { servings: 4 }
+nutrition: { calories: 732 }
+steps:
+  - section: Suppe
+    text: >
+      {oel} erwärmen. {knoblauch} pressen, {ingwer} fein reiben und mit
+      {currypaste} andämpfen. {bouillon}, {kokosmilch}, {erdnussbutter} und
+      {sojasauce} beigeben, aufkochen und bei kleinerer Hitze ca. 10 Minuten
+      köcheln.
+    ingredients:
+      - { id: oel, amount: 1, unit: EL, item: Erdnussöl }
+      - { id: knoblauch, amount: 2, item: Knoblauchzehen }
+      - { id: ingwer, amount: 20, unit: g, item: Ingwer }
+      - { id: currypaste, amount: 3, unit: EL, item: rote Currypaste }
+      - { id: bouillon, amount: 8, unit: dl, item: Gemüsebouillon }
+      - { id: kokosmilch, amount: 5, unit: dl, item: Kokosmilch light }
+      - { id: erdnussbutter, amount: 100, unit: g, item: Erdnussbutter }
+      - { id: sojasauce, amount: 2, unit: EL, item: Sojasauce }
+  - section: Suppe
+    text: >
+      {rueebli} und {pakchoi} in feine Streifen schneiden, beigeben und ca.
+      5 Minuten köcheln.
+    ingredients:
+      - { id: rueebli, amount: 1, item: Rüebli }
+      - { id: pakchoi, amount: 1, item: Pak Choi }
+  - section: Tofu
+    text: >
+      {tofu} in ca. 1 cm grosse Würfel schneiden und in einem tiefen Teller mit
+      {maizena} mischen. {oel} erhitzen, Hitze reduzieren und den Tofu unter
+      Wenden ca. 10 Minuten goldbraun braten. {sojasauce} mit {agave} verrühren,
+      daruntermischen und die Pfanne vom Herd nehmen.
+    ingredients:
+      - { id: tofu, amount: 260, unit: g, item: Tofu nature }
+      - { id: maizena, amount: 0.75, unit: EL, item: Maizena }
+      - { id: oel, amount: 1.5, unit: EL, item: Erdnussöl }
+      - { id: sojasauce, amount: 2, unit: EL, item: Sojasauce }
+      - { id: agave, amount: 1, unit: EL, item: Agavensirup }
+  - section: Anrichten
+    text: >
+      {nudeln} in siedendem Salzwasser ca. 4 Minuten kochen und abtropfen.
+    ingredients:
+      - { id: nudeln, amount: 250, unit: g, item: Ramen-Nudeln }
+  - section: Anrichten
+    text: >
+      Nudeln und Tofu in Schalen geben, Suppe darübergiessen. Mit {erdnuesse}
+      und {koriander} bestreuen.
+    ingredients:
+      - { id: erdnuesse, amount: 40, unit: g, item: gesalzene Erdnüsse }
+      - { id: koriander, amount: 0.5, unit: Bund, item: Koriander }
+source: { name: FOOBY Magazin }

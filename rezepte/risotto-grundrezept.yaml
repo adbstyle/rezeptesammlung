@@ -1,0 +1,39 @@
+id: risotto-grundrezept
+title: Risotto (Grundrezept)
+description: Cremiger, leicht fliessender Risotto, der Klassiker als Beilage.
+lang: de
+author: Betty Bossi
+date_published: 2026-12-13
+images: [images/risotto-grundrezept.jpg]
+image_credit: { name: Julien Pianetti / Unsplash, license: Unsplash License, url: "https://unsplash.com/photos/qIPRTMulc-g" }
+category: Beilage
+dish_type: Risotto
+cuisine: Italien
+diet: [vegetarian]
+difficulty: einfach
+times: { prep: 10, cook: 20 }
+yield: { servings: 4 }
+nutrition: { calories: 424 }
+steps:
+  - text: >
+      {zwiebel} fein hacken und in {oel} ca. 5 Minuten andämpfen. {reis} dazugeben
+      und unter Rühren glasig dünsten.
+    ingredients:
+      - { id: zwiebel, amount: 1, item: Zwiebel }
+      - { id: oel, amount: 1, unit: EL, item: Olivenöl }
+      - { id: reis, amount: 250, unit: g, item: Risottoreis, note: z. B. Carnaroli }
+  - text: Mit {wein} ablöschen und vollständig einkochen.
+    ingredients:
+      - { id: wein, amount: 2, unit: dl, item: Weisswein }
+  - text: >
+      {bouillon} dazugiessen, aufkochen und unter gelegentlichem Rühren ca.
+      20 Minuten köcheln, bis der Reis cremig und al dente ist.
+    ingredients:
+      - { id: bouillon, amount: 6.5, unit: dl, item: heisse Gemüsebouillon }
+  - text: >
+      {butter} und {parmesan} daruntermischen und mit {wuerze} abschmecken.
+    ingredients:
+      - { id: butter, amount: 40, unit: g, item: Butter }
+      - { id: parmesan, amount: 40, unit: g, item: geriebener Parmesan }
+      - { id: wuerze, item: Salz und Pfeffer }
+source: { name: Betty Bossi, url: "https://www.bettybossi.ch/de/rezepte/rezept/risotto-10009639/" }

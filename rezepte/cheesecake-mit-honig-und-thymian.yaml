@@ -1,0 +1,64 @@
+id: cheesecake-mit-honig-und-thymian
+title: Cheesecake mit Honig und Thymian
+description: Einfacher Cheesecake ohne Backen, mit Haferkeksboden, weisser Schokolade und Honig.
+lang: de
+author: Yotam Ottolenghi
+date_published: 2026-12-13
+images: [images/cheesecake-mit-honig-und-thymian.jpg]
+image_credit: { name: "Ottolenghi, SIMPLE" }
+category: Dessert
+dish_type: Kuchen & Torten
+diet: [vegetarian]
+difficulty: einfach
+times: { prep: 30, rest: 120 }
+yield: { servings: 8 }
+steps:
+  - section: Vorbereiten
+    text: Eine Springform (23 cm) mit Backpapier auskleiden.
+  - section: Vorbereiten
+    text: >
+      {joghurt} in einem mit Tuch ausgelegten Sieb über einer Schüssel kräftig
+      auspressen, bis noch etwa 340 g fester Joghurt bleiben.
+    ingredients:
+      - { id: joghurt, amount: 500, unit: g, item: griechischer Joghurt }
+  - section: Boden
+    text: >
+      {kekse} fein zerbröseln, mit {butter} (zerlassen) und {thymian} mischen.
+      In die Form drücken und kühl stellen.
+    ingredients:
+      - { id: kekse, amount: 200, unit: g, item: Haferkekse }
+      - { id: butter, amount: 60, unit: g, item: Butter }
+      - { id: thymian, amount: 1, unit: EL, item: Thymianblätter }
+  - section: Creme
+    text: >
+      {frischkaese} mit dem Joghurt, {puderzucker} und der abgeriebenen Schale
+      ({schale}) glatt rühren.
+    ingredients:
+      - { id: frischkaese, amount: 400, unit: g, item: Doppelrahmfrischkäse }
+      - { id: puderzucker, amount: 40, unit: g, item: Puderzucker, note: gesiebt }
+      - { id: schale, amount: 1, unit: TL, item: Zitronenschale, note: von 1 Bio-Zitrone }
+  - section: Creme
+    text: >
+      {schokolade} in Stücke brechen und über leicht siedendem Wasserbad
+      2–3 Minuten rührend schmelzen. Die Schüssel darf das Wasser nicht
+      berühren, und es darf kein Wasser hineingelangen. Gleichmässig unter die
+      Creme ziehen.
+    ingredients:
+      - { id: schokolade, amount: 150, unit: g, item: weisse Schokolade }
+  - section: Creme
+    text: >
+      Die Creme auf dem Boden glatt streichen und mindestens 2 Stunden kalt
+      stellen.
+  - section: Servieren
+    text: >
+      {honig} in einem kleinen Topf flüssig werden lassen, {thymian}
+      dazugeben, vom Herd nehmen und über den Cheesecake giessen. Aus der Form
+      lösen und in Stücke schneiden.
+    ingredients:
+      - { id: honig, amount: 60, unit: g, item: Honig }
+      - { id: thymian, amount: 0.5, unit: EL, item: Thymianblätter }
+equipment: [Springform 23 cm]
+notes: >
+  Lässt sich bis 2 Tage im Voraus zubereiten, Honig und Thymian erst vor dem
+  Servieren darübergeben. Der Boden wird mit der Zeit weicher.
+source: { name: "Ottolenghi, SIMPLE, S. 292" }

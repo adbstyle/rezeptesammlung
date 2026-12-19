@@ -308,6 +308,13 @@
       </article>`;
   }
 
+  // «Dazu passt»: Markdown-Links auf andere Rezepte in notes, [Titel](#/id).
+  function pairingHtml(recipe) {
+    const links = [...String(recipe.notes || "").matchAll(/\[([^\]]+)\]\(#\/([a-z0-9-]+)\)/g)]
+      .map((m) => `<a href="#/${m[2]}">${esc(m[1])}</a>`);
+    return links.length ? `<p class="detail__desc">Dazu passt: ${links.join(", ")}</p>` : "";
+  }
+
   function detailTemplate(recipe) {
     const ingredients = collectIngredients(recipe.steps);
     const img = imageUrl(recipe);
@@ -322,6 +329,7 @@
           ${recipe.yield && recipe.yield.servings ? `<span>${esc(recipe.yield.servings)} Portionen</span>` : ""}
         </div>
         ${timeTilesHtml(recipe)}
+        ${pairingHtml(recipe)}
       </div>
       <div class="detail__grid">
         <div class="detail__ingredients">

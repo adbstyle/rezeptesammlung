@@ -1,0 +1,55 @@
+id: shakshuka
+title: Shakshuka
+description: Pochierte Eier in würziger Tomaten-Paprika-Sauce mit Feta.
+lang: de
+author: Sonja (Madame Cuisine)
+date_published: 2026-12-13
+images: [images/shakshuka.jpg]
+image_credit: { name: murtts / Unsplash, license: Unsplash License, url: "https://unsplash.com/photos/shakshuka-in-black-skillet-breakfast-ix3nciw0FsA" }
+category: Hauptgericht
+diet: [vegetarian]
+difficulty: einfach
+times: { prep: 15, cook: 45 }
+yield: { servings: 2 }
+nutrition: { calories: 440 }
+steps:
+  - text: >
+      {zwiebel} halbieren und sehr dünn schneiden, {knoblauch} fein hacken,
+      {paprika} entkernen und in feine Streifen schneiden.
+    ingredients:
+      - { id: zwiebel, amount: 1, item: Zwiebel }
+      - { id: knoblauch, amount: 1, item: Knoblauchzehe }
+      - { id: paprika, amount: 1, item: rote Peperoni }
+  - text: >
+      {oel} in einer grossen, ofenfesten Pfanne erhitzen. Zwiebel und Peperoni
+      bei kleiner Hitze etwa 20 Minuten weich schmoren, den Knoblauch in den
+      letzten Minuten mitdünsten. Den Ofen auf 190 Grad Ober-/Unterhitze
+      vorheizen.
+    ingredients:
+      - { id: oel, amount: 2, unit: EL, item: Olivenöl, note: bis 3 EL }
+  - text: >
+      {kuemmel}, {paprikapulver} und {cayenne} kurz mitrösten.
+    ingredients:
+      - { id: kuemmel, amount: 0.5, unit: TL, item: Kreuzkümmel }
+      - { id: paprikapulver, amount: 0.5, unit: TL, item: süsses Paprikapulver }
+      - { id: cayenne, amount: 0.25, unit: TL, item: Cayennepfeffer oder Chilipulver }
+  - text: >
+      {tomaten} dazugeben, zerdrücken, mit {wuerze} würzen und 10–15 Minuten
+      einkochen.
+    ingredients:
+      - { id: tomaten, amount: 1, item: Dose geschälte Tomaten, note: ca. 380 g }
+      - { id: wuerze, item: Salz und Pfeffer }
+  - text: >
+      {feta} zerbröseln und unterrühren. Mulden in die Sauce drücken und {eier}
+      hineingleiten lassen, leicht salzen und pfeffern.
+    ingredients:
+      - { id: feta, amount: 100, unit: g, item: Feta }
+      - { id: eier, amount: 4, item: Eier }
+  - text: >
+      Offen im Ofen 8–10 Minuten backen, bis das Eiweiss gestockt ist. Mit
+      {koriander} bestreuen und mit {brot} direkt aus der Pfanne servieren.
+    ingredients:
+      - { id: koriander, amount: 2, unit: EL, item: frischer Koriander, note: bis 3 EL }
+      - { id: brot, item: Brot }
+equipment: [ofenfeste Pfanne]
+source: { name: Madame Cuisine, url: "https://www.madamecuisine.de/shakshuka-schakschuka/" }

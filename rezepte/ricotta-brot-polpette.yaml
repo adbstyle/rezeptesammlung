@@ -1,0 +1,66 @@
+id: ricotta-brot-polpette
+title: Ricotta-Brot-Polpette
+description: Vegetarische Bällchen aus Brot und Ricotta in Tomatensugo.
+lang: de
+author: Fooby
+date_published: 2026-12-13
+images: [images/ricotta-brot-polpette.jpg]
+image_credit: { name: Tommao Wang / Unsplash, license: Unsplash License, url: "https://unsplash.com/photos/sB0zWVbzHh8" }
+category: Hauptgericht
+cuisine: Italien
+diet: [vegetarian]
+times: { prep: 45, rest: 15 }
+yield: { servings: 4, description: Für 4 Personen (ca. 25 Bällchen) }
+nutrition: { calories: 559, protein: 22, carbohydrates: 45, fat: 30 }
+steps:
+  - section: Polpette
+    text: >
+      {brot} in Stücke brechen, mit {milch} übergiessen und zugedeckt ca.
+      15 Minuten einweichen.
+    ingredients:
+      - { id: brot, amount: 250, unit: g, item: Brot vom Vortag }
+      - { id: milch, amount: 2, unit: dl, item: Milch }
+  - section: Polpette
+    text: >
+      {zwiebeln} und {knoblauch} fein hacken, {rosmarin} fein schneiden. Alles in
+      {oel} ca. 10 Minuten sanft dämpfen.
+    ingredients:
+      - { id: zwiebeln, amount: 2, item: Zwiebeln }
+      - { id: knoblauch, amount: 2, item: Knoblauchzehen }
+      - { id: rosmarin, amount: 3, unit: Zweig, item: Rosmarin }
+      - { id: oel, amount: 2, unit: EL, item: Olivenöl }
+  - section: Polpette
+    text: >
+      Das Brot im Cutter grob hacken. {ei} verklopfen, {basilikum} fein
+      schneiden und beides mit {ricotta}, {parmesan} und der Zwiebelmischung zum
+      Brot geben. Mit {salz} und {pfeffer} würzen, von Hand kneten, bis die
+      Masse zusammenhält, und ca. 25 Bällchen formen.
+    ingredients:
+      - { id: ei, amount: 1, item: Ei }
+      - { id: basilikum, amount: 0.5, unit: Bund, item: Basilikum }
+      - { id: ricotta, amount: 250, unit: g, item: Ricotta }
+      - { id: parmesan, amount: 40, unit: g, item: geriebener Parmesan }
+      - { id: salz, amount: 0.75, unit: TL, item: Salz }
+      - { id: pfeffer, item: Pfeffer }
+  - section: Braten
+    text: >
+      {pinienkerne} ohne Fett rösten und beiseitestellen. In derselben Pfanne
+      wenig {bratoel} erhitzen und die Bällchen portionenweise bei kleinerer
+      Hitze je ca. 10 Minuten rundum goldbraun braten. Herausnehmen.
+    ingredients:
+      - { id: pinienkerne, amount: 2, unit: EL, item: Pinienkerne }
+      - { id: bratoel, item: Öl zum Braten }
+  - section: Sugo
+    text: >
+      {passata}, {sugooel} und {zucker} in dieselbe Pfanne geben, mit
+      {sugosalz} und {pfeffer} würzen und ca. 10 Minuten köcheln. Bällchen darin
+      heiss werden lassen. Mit {blaetter} und den Pinienkernen servieren.
+    ingredients:
+      - { id: passata, amount: 750, unit: g, item: passierte Tomaten }
+      - { id: sugooel, amount: 2, unit: EL, item: Olivenöl }
+      - { id: zucker, amount: 1, unit: TL, item: Zucker }
+      - { id: sugosalz, amount: 0.5, unit: TL, item: Salz }
+      - { id: pfeffer, item: Pfeffer }
+      - { id: blaetter, amount: 0.5, unit: Bund, item: Basilikumblätter }
+notes: Ist das Brot sehr hart, 4 dl Milch nehmen und mindestens 30 Minuten einweichen.
+source: { name: Fooby, url: "https://fooby.ch/de/rezepte/21977/ricotta-brot-polpette-" }

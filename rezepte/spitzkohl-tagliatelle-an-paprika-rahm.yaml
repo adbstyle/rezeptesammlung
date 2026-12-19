@@ -1,0 +1,57 @@
+id: spitzkohl-tagliatelle-an-paprika-rahm
+title: Spitzkohl-Tagliatelle an Paprika-Rahm
+description: Eine leichte und zugleich sättigende Pasta für die schnelle Küche.
+lang: de
+author: La Cucina
+date_published: 2026-12-13
+images: [images/spitzkohl-tagliatelle-an-paprika-rahm.jpg]
+image_credit: { name: La Cucina }
+category: Hauptgericht
+dish_type: Pasta
+diet: [vegetarian]
+difficulty: einfach
+times: { prep: 20, cook: 20 }
+yield: { servings: 4 }
+steps:
+  - text: >
+      {spitzkohl} (ca. 500 g) längs vierteln, Strunk entfernen und quer so breit
+      wie die Tagliatelle schneiden. Im Sieb mit wenig {salz} mischen und gut
+      5 Minuten ziehen lassen.
+    ingredients:
+      - { id: spitzkohl, amount: 1, item: kleiner Spitzkohl, note: ca. 500 g }
+      - { id: salz, item: Salz }
+  - text: >
+      {zwiebeln} rüsten, das Weisse fein hacken und das Grün in dünne Ringe
+      schneiden.
+    ingredients:
+      - { id: zwiebeln, amount: 2, item: Frühlingszwiebeln }
+  - text: >
+      {butter} in einer grossen Pfanne erhitzen und die Frühlingszwiebeln samt
+      Grün andünsten. Den Kohl 3–4 Minuten mitdünsten. Mit {wein} ablöschen und
+      fast ganz einkochen. {bouillon} dazugiessen und den Kohl zugedeckt
+      10 Minuten dünsten.
+    ingredients:
+      - { id: butter, amount: 2, unit: EL, item: Butter }
+      - { id: wein, amount: 1, unit: dl, item: Weisswein }
+      - { id: bouillon, amount: 1.5, unit: dl, item: Gemüsebouillon }
+  - text: >
+      Inzwischen {tagliatelle} in reichlich kochendem Wasser mit {salz} sehr
+      knapp bissfest garen, sie ziehen später noch nach.
+    ingredients:
+      - { id: tagliatelle, amount: 250, unit: g, item: Tagliatelle }
+      - { id: salz, item: Salz }
+  - text: >
+      {schnittlauch} in Röllchen schneiden. {creme} mit {paprika} verrühren und
+      leicht salzen.
+    ingredients:
+      - { id: schnittlauch, amount: 1, unit: Bund, item: Schnittlauch }
+      - { id: creme, amount: 100, unit: g, item: Crème fraîche }
+      - { id: paprika, amount: 2, unit: TL, item: Paprika edelsüss }
+  - text: >
+      Nudeln gut abtropfen und mit dem Paprika-Rahm unter den Kohl mischen. Etwa
+      3 Minuten leise köcheln, dann den Schnittlauch unterziehen. Mit Salz und
+      {pfeffer} abschmecken und sofort in tiefen Tellern servieren, nach
+      Belieben mit etwas zusätzlicher Crème fraîche.
+    ingredients:
+      - { id: pfeffer, item: schwarzer Pfeffer, note: aus der Mühle }
+source: { name: La Cucina }

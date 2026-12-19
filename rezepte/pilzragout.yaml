@@ -1,0 +1,56 @@
+id: pilzragout
+title: Pilzragout
+description: Schnelles, cremiges Ragout aus Champignons und getrockneten Steinpilzen.
+lang: de
+author: Emmi
+date_published: 2026-12-13
+images: [images/pilzragout.jpg]
+image_credit: { name: Jenn Kosar / Unsplash, license: Unsplash License, url: "https://unsplash.com/photos/wJE_827HhDg" }
+category: Hauptgericht
+diet: [vegetarian]
+difficulty: einfach
+times: { prep: 15, cook: 15 }
+yield: { servings: 4 }
+steps:
+  - text: >
+      {steinpilze} in {heisswasser} kochend heissem Wasser 5 Minuten einweichen.
+      Das Einweichwasser aufbewahren.
+    ingredients:
+      - { id: steinpilze, amount: 20, unit: g, item: getrocknete Steinpilze }
+      - { id: heisswasser, amount: 200, unit: ml, item: Wasser zum Einweichen }
+  - text: >
+      {champignons} trocken abbürsten und vierteln. Steinpilze abgiessen und
+      klein schneiden. {zwiebel} und {knoblauch} fein würfeln.
+    ingredients:
+      - { id: champignons, amount: 500, unit: g, item: frische Champignons }
+      - { id: zwiebel, amount: 1, item: grosse Zwiebel, note: ca. 100 g }
+      - { id: knoblauch, amount: 1, item: Knoblauchzehe }
+  - text: >
+      {oel} in einer grossen Pfanne erhitzen, Zwiebel und Knoblauch glasig
+      dünsten. Alle Pilze dazugeben und bei hoher Hitze etwa 5 Minuten anbraten.
+    ingredients:
+      - { id: oel, amount: 2, unit: EL, item: neutrales Pflanzenöl }
+  - text: >
+      Mit {wein} ablöschen und fast ganz einkochen.
+    ingredients:
+      - { id: wein, amount: 100, unit: ml, item: Weisswein }
+  - text: >
+      Einweichwasser, {bouillon} und {rahm} dazugiessen. Mit {salz}, {majoran},
+      {zitrone} und {pfeffer} würzen und etwa 5 Minuten köcheln.
+    ingredients:
+      - { id: bouillon, amount: 125, unit: ml, item: Gemüsebouillon }
+      - { id: rahm, amount: 200, unit: g, item: Rahm, note: 30 % Fett }
+      - { id: salz, amount: 0.5, unit: TL, item: Salz }
+      - { id: majoran, amount: 0.5, unit: TL, item: getrockneter Majoran }
+      - { id: zitrone, amount: 0.5, unit: TL, item: Zitronensaft }
+      - { id: pfeffer, amount: 1, unit: Msp, item: schwarzer Pfeffer }
+  - text: >
+      Ist das Ragout noch zu dünn, {staerke} mit {wasser} glatt rühren und nach
+      und nach einrühren, bis die Sauce sämig ist.
+    ingredients:
+      - { id: staerke, amount: 1, unit: TL, item: Speisestärke }
+      - { id: wasser, amount: 1, unit: TL, item: Wasser }
+notes: >
+  Passt zu Knödeln, Nudeln, Rösti oder Baguette. Ohne Wein einfach mehr
+  Bouillon nehmen.
+source: { name: emmikochteinfach.de, url: "https://emmikochteinfach.de/pilzragout/" }

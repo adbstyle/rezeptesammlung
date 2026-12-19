@@ -1,0 +1,60 @@
+id: ottolenghi-falafel
+title: Ottolenghi-Falafel
+description: Knusprige Falafel aus eingeweichten Kichererbsen mit Kräutern, Gewürzen und Sesam.
+lang: de
+author: Yotam Ottolenghi, Sami Tamimi
+date_published: 2026-12-13
+images: [images/ottolenghi-falafel.jpg]
+image_credit: { name: "Rodrigo Rodrigues / Unsplash", license: "Unsplash License", url: "https://unsplash.com/photos/bowl-of-falafel-with-dipping-sauce-and-parsley-MlcewVImrOM" }
+category: Hauptgericht
+diet: [vegan]
+keywords: [meze]
+difficulty: mittel
+times: { prep: 30, cook: 15, rest: 60, lead: 840 }
+yield: { servings: 4 }
+steps:
+  - text: >
+      {kichererbsen} in einer grossen Schüssel mit reichlich kaltem Wasser (mind.
+      doppelte Menge) über Nacht einweichen.
+    ingredients:
+      - { id: kichererbsen, amount: 250, unit: g, item: getrocknete Kichererbsen }
+  - text: >
+      Kichererbsen gut abtropfen. {zwiebel} fein hacken, {knoblauch} zerdrücken,
+      {petersilie} und {koriandergruen} fein hacken und alles mischen. Zweimal
+      durch die feinste Scheibe des Fleischwolfs drehen oder portionenweise
+      30–40 Sekunden in der Küchenmaschine fein zerkleinern. Die Masse darf nicht
+      breiig werden.
+    ingredients:
+      - { id: zwiebel, amount: 0.5, item: mittelgrosse Zwiebel, note: ca. 80 g }
+      - { id: knoblauch, amount: 1, item: Knoblauchzehe }
+      - { id: petersilie, amount: 1, unit: EL, item: glatte Petersilie }
+      - { id: koriandergruen, amount: 2, unit: EL, item: Koriandergrün }
+  - text: >
+      {cayenne}, {kreuzkuemmel}, {koriander}, {kardamom}, {backpulver}, {salz},
+      {mehl} und {wasser} dazugeben und von Hand zu einem glatten Teig
+      verarbeiten. Zugedeckt 1 Stunde kühl stellen.
+    ingredients:
+      - { id: cayenne, amount: 0.25, unit: TL, item: Cayennepfeffer }
+      - { id: kreuzkuemmel, amount: 0.5, unit: TL, item: gemahlener Kreuzkümmel }
+      - { id: koriander, amount: 0.5, unit: TL, item: gemahlener Koriander }
+      - { id: kardamom, amount: 0.25, unit: TL, item: gemahlener Kardamom }
+      - { id: backpulver, amount: 0.5, unit: TL, item: Backpulver }
+      - { id: salz, amount: 1.5, unit: TL, item: Salz }
+      - { id: mehl, amount: 1.5, unit: EL, item: Mehl }
+      - { id: wasser, amount: 3, unit: EL, item: Wasser }
+  - text: >
+      {oel} in einen hohen, schweren Topf geben (ca. 7 cm hoch) und auf 180 Grad
+      erhitzen.
+    ingredients:
+      - { id: oel, amount: 750, unit: ml, item: Sonnenblumenöl zum Frittieren, scalable: false }
+  - text: >
+      Mit nassen Händen je 1 EL Teig zu walnussgrossen Bällchen oder Küchlein
+      formen und fest zusammendrücken.
+  - text: >
+      Mit {sesam} bestreuen und portionenweise ca. 4 Minuten frittieren, bis sie
+      aussen braun und innen durchgegart sind. Auf Küchenpapier abtropfen und
+      sofort servieren.
+    ingredients:
+      - { id: sesam, amount: 1, unit: EL, item: Sesamsamen }
+notes: Ein Eisportionierer hilft beim Formen.
+source: { name: "Ottolenghi & Tamimi, Jerusalem" }

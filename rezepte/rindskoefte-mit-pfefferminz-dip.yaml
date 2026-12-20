@@ -1,0 +1,64 @@
+id: rindskoefte-mit-pfefferminz-dip
+title: Rindsköfte mit Pfefferminz-Dip
+description: >
+  Würzige Köfte aus Rindshackfleisch mit Za'atar, Kreuzkümmel und Zimt, in der
+  Pfanne gebraten und mit einem erfrischenden Joghurt-Pfefferminz-Dip serviert.
+lang: de
+author: Betty Bossi
+date_published: 2022-06-21
+images: [images/rindskoefte-mit-pfefferminz-dip.jpg]
+image_credit: { name: Betty Bossi, url: "https://www.bettybossi.ch/de/rezepte/rezept/kofte-mit-pfefferminz-dip-10009059/" }
+category: Hauptgericht
+cuisine: orientalisch
+keywords: [köfte, rind, hackfleisch, zaatar, minze, joghurt, meze]
+difficulty: einfach
+times: { prep: 30 }   # «Vor- und Zubereiten: ca. 30 Min.»
+yield: { servings: 4 }
+nutrition: { calories: 330, protein: 36, carbohydrates: 7, fat: 18 }   # Betty-Bossi-Werte (Rind und Lamm)
+
+steps:
+  - section: Köfte
+    text: >
+      Ofen auf 60 °C vorheizen, Platte und Teller vorwärmen. {schalotte}
+      schälen und fein hacken, {knoblauch} pressen, {petersilie} fein
+      schneiden, alles in eine Schüssel geben. {hackfleisch}, {ei},
+      {couscous}, {zaatar}, {kreuzkuemmel}, {zimt} und {salz} beigeben,
+      mischen. Von Hand gut kneten, bis sich die Zutaten zu einer kompakten
+      Masse verbinden. Masse mit nassen Händen in 12 Portionen teilen, diese
+      oval formen und etwas flach drücken.
+    ingredients:
+      - { id: schalotte, amount: 1, item: Schalotte }
+      - { id: knoblauch, amount: 1, item: Knoblauchzehe }
+      - { id: petersilie, amount: 0.5, unit: Bund, item: glattblättrige Petersilie }
+      - { id: hackfleisch, amount: 600, unit: g, item: Rindshackfleisch }
+      - { id: ei, amount: 1, item: Ei }
+      - { id: couscous, amount: 2, unit: EL, item: Couscous }
+      - { id: zaatar, amount: 2, unit: TL, item: Za'atar, note: "Ersatz: je 1 TL Edelsüss-Paprika und Sesam" }
+      - { id: kreuzkuemmel, amount: 0.25, unit: TL, item: Kreuzkümmelpulver }
+      - { id: zimt, amount: 0.25, unit: TL, item: Zimt }
+      - { id: salz, amount: 0.75, unit: TL, item: Salz }
+
+  - section: Köfte
+    text: >
+      Wenig {oel} in einer Bratpfanne heiss werden lassen. Hitze reduzieren,
+      Köfte portionenweise bei mittlerer Hitze beidseitig je ca. 6 Minuten
+      braten. Herausnehmen und warm stellen.
+    ingredients:
+      - { id: oel, item: Öl, note: zum Braten }
+
+  - section: Dip
+    text: >
+      {minze} fein schneiden und mit dem {joghurt} mischen. Von der
+      {zitrone} wenig Schale dazureiben, 1 TL Saft dazupressen, verrühren.
+      Joghurt-Dip zu den Köfte servieren.
+    ingredients:
+      - { id: minze, amount: 3, unit: Zweig, item: Pfefferminze }
+      - { id: joghurt, amount: 150, unit: g, item: griechisches Joghurt nature }
+      - { id: zitrone, amount: 1, item: Bio-Zitrone }
+
+equipment: [Bratpfanne]
+source: { name: Betty Bossi, url: "https://www.bettybossi.ch/de/rezepte/rezept/kofte-mit-pfefferminz-dip-10009059/" }
+notes: >
+  Im Originalrezept mit Hackfleisch aus Rind und Lamm, hier nur mit Rind.
+  Za'atar ist eine Gewürzmischung aus Sumach, Thymian und Sesam. Dazu passt
+  Fladenbrot.

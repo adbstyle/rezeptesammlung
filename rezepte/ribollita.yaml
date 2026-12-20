@@ -1,0 +1,51 @@
+id: ribollita
+title: Ribollita
+description: Deftige toskanische Bauernsuppe mit Gemüse, Lauch und Kohl.
+lang: de
+author: Madame Cuisine
+date_published: 2026-12-13
+images: [images/ribollita.jpg]
+category: Hauptgericht
+dish_type: Suppe
+cuisine: Italien
+diet: [vegetarian]
+difficulty: einfach
+times: { prep: 20, cook: 30 }
+yield: { servings: 4 }
+steps:
+  - text: >
+      {zwiebel} und {knoblauch} in {oel} mit {kraeuter} und {tomatenpueree}
+      andämpfen.
+    ingredients:
+      - { id: zwiebel, amount: 1, item: grosse Zwiebel }
+      - { id: knoblauch, amount: 2, item: Knoblauchzehen }
+      - { id: oel, amount: 2, unit: EL, item: Olivenöl }
+      - { id: kraeuter, item: frischer Thymian oder Majoran }
+      - { id: tomatenpueree, amount: 1, unit: EL, item: Tomatenpüree, note: bis 2 EL }
+  - text: >
+      {sellerie} und {rueebli} schneiden, beifügen und mitdünsten.
+    ingredients:
+      - { id: sellerie, amount: 1, item: mittlerer Stangensellerie }
+      - { id: rueebli, amount: 2, item: Rüebli }
+    image: true
+  - text: >
+      {tomaten} und {bouillon} dazugeben und 15 Minuten köcheln lassen.
+    ingredients:
+      - { id: tomaten, amount: 200, unit: g, item: stückige Tomaten }
+      - { id: bouillon, amount: 600, unit: ml, item: Gemüsefond }
+  - text: Ein Drittel der Suppe herausnehmen, mixen oder pürieren und wieder beifügen.
+  - text: >
+      {lauch} in feine Streifen schneiden, {kohl} ebenfalls klein schneiden.
+      Beides beifügen und 5–7 Minuten kochen.
+    ingredients:
+      - { id: lauch, amount: 1, item: Lauch }
+      - { id: kohl, amount: 3, unit: Blatt, item: Grünkohl oder Palmkohl, note: bis 4 Blätter }
+  - text: Mit {kaese} und {petersilie} servieren.
+    ingredients:
+      - { id: kaese, item: geriebener Käse }
+      - { id: petersilie, item: geschnittene Petersilie }
+  - text: Nach Belieben mit {chili} oder {ajvar} ergänzen.
+    ingredients:
+      - { id: chili, item: Chiliflocken }
+      - { id: ajvar, item: Ajvar }
+source: { name: Madame Cuisine, url: "https://www.madamecuisine.de/ribollita-toskanische-bauernsuppe/" }
